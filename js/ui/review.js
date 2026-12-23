@@ -5,6 +5,10 @@ function totalMessage({ status, read, declared }) {
   if (status === 'ok') {
     return { tone: 'ok', text: `Somei ${read} questões, e o edital declara ${read}.`, evidence: declared };
   }
+  if (status === 'ambiguous') {
+    const values = declared.map((d) => d.value).sort((a, b) => a - b).join(', ');
+    return { tone: 'warn', text: `Somei ${read} questões. O edital declara totais diferentes (${values}): confira se ${read} é o do seu cargo.`, evidence: declared };
+  }
   if (status === 'mismatch') {
     const values = declared.map((d) => d.value).sort((a, b) => a - b).join(', ');
     return { tone: 'warn', text: `Somei ${read} questões, mas o edital fala em ${values}. Confira o quadro de provas.`, evidence: declared };

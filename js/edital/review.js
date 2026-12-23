@@ -31,7 +31,8 @@ function checkTotal(plan, lines) {
   const declared = declaredTotals(lines);
   if (!declared.length) return { status: 'unknown', read, declared };
   const match = declared.find((d) => d.value === read);
-  return match ? { status: 'ok', read, declared: [match] } : { status: 'mismatch', read, declared };
+  if (!match) return { status: 'mismatch', read, declared };
+  return declared.length > 1 ? { status: 'ambiguous', read, declared } : { status: 'ok', read, declared };
 }
 
 /* ---------- Trecho de origem ---------- */
