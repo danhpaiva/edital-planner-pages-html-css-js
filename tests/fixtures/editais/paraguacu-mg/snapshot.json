@@ -1,0 +1,377 @@
+{
+  "documentos": [
+    "edital.txt: edital",
+    "edital.txt: atribuicoes",
+    "edital.txt: programa",
+    "edital.txt: cronograma",
+    "edital.txt: outro",
+    "edital.txt: outro",
+    "edital.txt: outro",
+    "retificacao.txt: retificacao"
+  ],
+  "prova": "2027-02-28",
+  "inscricoes": "28/12/2026 a 27/01/2027",
+  "cargos": [
+    {
+      "cargo": "15 Assistente Social",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 21 assuntos f7053d98b2 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "63a7f383a6"
+    },
+    {
+      "cargo": "1 Auxiliar de Cozinheira",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "d6c41971d1"
+    },
+    {
+      "cargo": "10 Auxiliar de Educador",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "cabf737f69"
+    },
+    {
+      "cargo": "2 Auxiliar de Saúde Bucal",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "f74c4139e7"
+    },
+    {
+      "cargo": "3 Barqueiro MAF Nível 2",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "e8232a4526"
+    },
+    {
+      "cargo": "4 Cozinheira",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "6e26044818"
+    },
+    {
+      "cargo": "11 Educador",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos f736d0f120 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 15 assuntos bc1c69a4fb | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "1ba1fe0b4b"
+    },
+    {
+      "cargo": "16 Enfermeiro (ESF)",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 20 assuntos 1f11d3786c | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "14149248a5"
+    },
+    {
+      "cargo": "17 Farmacêutico",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 42 assuntos 70680d91d5 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "31b367ca41"
+    },
+    {
+      "cargo": "12 Guarda Civil Municipal",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos f736d0f120 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 34 assuntos 915f091d2a | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "303e1234c9"
+    },
+    {
+      "cargo": "18 Médico (ESF)",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 29 assuntos 90c411604e | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "ab52c0a1b6"
+    },
+    {
+      "cargo": "19 Médico Psiquiatra",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 25 assuntos c383bc212c | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "6e86d5aff6"
+    },
+    {
+      "cargo": "20 Médico Regulador",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 25 assuntos c383bc212c | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "19fca68b54"
+    },
+    {
+      "cargo": "21 Médico Veterinário",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 21 assuntos b515ce1050 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "c2e3a73784"
+    },
+    {
+      "cargo": "5 Monitor de Transporte Escolar",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "88cdc3c1f1"
+    },
+    {
+      "cargo": "6 Motorista",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "584cf99d08"
+    },
+    {
+      "cargo": "22 Nutricionista",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 13 assuntos 893a34e83a | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "938751a9b7"
+    },
+    {
+      "cargo": "7 Operador de Máquinas Leves",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "f0f18b1914"
+    },
+    {
+      "cargo": "8 Operador de Máquinas Pesadas",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "0ff56754e0"
+    },
+    {
+      "cargo": "9 Servente Contínuo",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c99c9c6318 | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico-Matemático | 3 assuntos 20fb1bfb3a | questões 10 pontos 3 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "d2c6b43110"
+    },
+    {
+      "cargo": "13 Técnico de Enfermagem",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos f736d0f120 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 32 assuntos 0830287a6f | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "07c80f425c"
+    },
+    {
+      "cargo": "14 Técnico de Enfermagem (ESF)",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos f736d0f120 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 32 assuntos 0830287a6f | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "c0e8373994"
+    },
+    {
+      "cargo": "23 Terapeuta Ocupacional",
+      "materias": [
+        "Língua Portuguesa | 17 assuntos 2fa8a0c224 | questões 10 pontos 2 peso -",
+        "Legislação | 2 assuntos 2461eeed64 | questões 10 pontos 2 peso -",
+        "Informática | 20 assuntos c20e700a6e | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico-Matemático | 18 assuntos 5305806533 | questões 5 pontos 2 peso -",
+        "Conhecimentos Específicos | 19 assuntos 8e5ff981af | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 1 altera o cronograma: confira as datas no arquivo \"retificacao.txt\"."
+      ],
+      "atribuicoes": "b73ea0dc04"
+    }
+  ]
+}

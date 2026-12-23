@@ -1,0 +1,50 @@
+{
+  "documentos": [
+    "edital-001.txt: edital",
+    "edital-001.txt: outro",
+    "edital-001.txt: cronograma",
+    "edital-001.txt: programa",
+    "edital-001.txt: outro",
+    "edital-001.txt: outro",
+    "edital-002.txt: edital",
+    "edital-002.txt: outro",
+    "edital-002.txt: cronograma",
+    "edital-002.txt: programa",
+    "edital-002.txt: outro",
+    "edital-002.txt: outro"
+  ],
+  "prova": "2027-01-24",
+  "inscricoes": "28/09/2026 a 18/11/2026",
+  "cargos": [
+    {
+      "cargo": "1 Guarda Municipal Nível II",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos 6eb5e3e833 | questões 15 pontos 1 peso -",
+        "Noções de Direito | 68 assuntos ac5c3ac3c8 | questões 20 pontos 1 peso -",
+        "Legislação Extravagante | 10 assuntos c56f3fb355 | questões 15 pontos 1 peso -",
+        "Conhecimentos Específicos | 4 assuntos 01883eaf49 | questões 20 pontos 2 peso -",
+        "Informática | 17 assuntos afc26f57dd | questões 10 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar true | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": ""
+    },
+    {
+      "cargo": "1001 Guarda Municipal Nível III – Psicólogo",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos 6eb5e3e833 | questões 15 pontos 1 peso -",
+        "Noções de Direito | 68 assuntos ac5c3ac3c8 | questões 20 pontos 1 peso -",
+        "Legislação Extravagante | 10 assuntos c56f3fb355 | questões 15 pontos 1 peso -",
+        "Conhecimentos Específicos | 23 assuntos 976ee902ae | questões 20 pontos 2 peso -",
+        "Informática | 17 assuntos afc26f57dd | questões 10 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar true | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": ""
+    }
+  ]
+}

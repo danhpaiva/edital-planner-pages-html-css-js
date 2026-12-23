@@ -1,0 +1,19 @@
+[
+  { "titulo": "Técnica Pomodoro", "texto": "Estude 25 minutos sem interrupções e descanse 5. A cada 4 ciclos, faça uma pausa maior, de 15 a 30 minutos." },
+  { "titulo": "Ciclo de Estudos", "texto": "Em vez de amarrar matérias a dias fixos, siga uma fila. Se perder um dia, continue de onde parou, sem deixar nenhuma disciplina para trás." },
+  { "titulo": "Revisão em 24 horas", "texto": "Revise o conteúdo no dia seguinte, por 10 a 15 minutos. É quando a curva do esquecimento cai mais rápido." },
+  { "titulo": "Revisão em 7 e 30 dias", "texto": "Retome o assunto uma semana e um mês depois. Cada revisão espaçada torna a lembrança mais duradoura." },
+  { "titulo": "Lei Seca", "texto": "Reserve um horário para ler o texto literal da lei. Marque prazos, competências, exceções e palavras como “somente”, “salvo” e “vedado”." },
+  { "titulo": "Resolva questões", "texto": "Resolva questões logo após estudar cada assunto, de preferência da mesma banca. Elas mostram como o conteúdo é cobrado." },
+  { "titulo": "Caderno de erros", "texto": "Anote cada questão errada, o motivo do erro e a regra correta. Revise o caderno toda semana." },
+  { "titulo": "Simulados", "texto": "Faça simulados periódicos com tempo cronometrado e sem consulta. Treine também a ordem das disciplinas e o preenchimento do gabarito." },
+  { "titulo": "Recordação ativa", "texto": "Feche o material e tente explicar o assunto de memória. Lembrar ensina mais do que reler e grifar." },
+  { "titulo": "Entenda a banca", "texto": "Analise provas anteriores para descobrir os temas recorrentes, o estilo das alternativas e as pegadinhas mais comuns." },
+  { "titulo": "Peso das disciplinas", "texto": "Confira no edital o número de questões, os pesos e a nota mínima. Dedique mais tempo ao que rende mais pontos e onde você está mais fraco." },
+  { "titulo": "Sono é estudo", "texto": "A memória se consolida durante o sono. Trocar horas de descanso por leitura costuma sair caro." },
+  { "titulo": "Celular longe", "texto": "Deixe o celular em outro cômodo ou ative o modo foco. Cada interrupção custa minutos para recuperar a concentração." },
+  { "titulo": "Redação e discursivas", "texto": "Se houver prova discursiva, escreva pelo menos um texto por semana, à mão, respeitando o limite de linhas e o tempo." },
+  { "titulo": "Atualidades em doses", "texto": "Acompanhe notícias relevantes em blocos curtos e frequentes, anotando temas que se conectam com o edital." },
+  { "titulo": "Constância vence intensidade", "texto": "Três horas todos os dias rendem mais do que quinze horas em um único fim de semana. Defina uma meta que você consiga sustentar." },
+  { "titulo": "Cuide do corpo", "texto": "Hidrate-se, alongue-se nas pausas e pratique atividade física. O preparo para o concurso é uma maratona." }
+]

@@ -1,0 +1,27 @@
+EDITAL PLANNER
+# Modelo padrão. Preencha, salve como .txt (UTF-8) e envie em "Importar o edital".
+# Não apague a primeira linha. Linhas que começam com # são comentários.
+
+# Todos os campos abaixo são opcionais.
+Concurso: Prefeitura de Exemplo, Edital 01/2027
+Data da prova: 14/03/2027
+Inscrições: 01/01/2027 a 31/01/2027
+Zerar matéria elimina: não
+
+# Para vários cargos no mesmo arquivo, repita o bloco a partir de CARGO.
+CARGO: Analista Administrativo
+
+# MATÉRIA: nome | questões | pontos por questão
+# Questões e pontos são opcionais, mas definem o peso e a calculadora de simulado.
+# Acrescente "| discursiva" para redação (nesse caso, os pontos são a nota máxima).
+MATÉRIA: Língua Portuguesa | 10 questões | 3 pontos
+- Interpretação de textos
+- Concordância verbal e nominal
+- Crase
+
+MATÉRIA: Conhecimentos Específicos | 15 questões | 4 pontos
+- Administração pública
+- Licitações e contratos
+
+MATÉRIA: Redação | 1 questão | 20 pontos | discursiva
+- Texto dissertativo-argumentativo

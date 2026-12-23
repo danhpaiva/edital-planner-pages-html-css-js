@@ -1,0 +1,426 @@
+/* ---------- Sistema visual: painel com menu lateral ----------
+   Menu em petróleo, conteúdo claro e denso, cronograma em tabela.
+   Cor da marca: PANTONE 14-4812 Aqua Splash (aprox. #85CED1 em tela). */
+:root {
+  color-scheme: light dark; /* segue o sistema */
+  --aqua: #85ced1;
+  --side: light-dark(#0e3135, #081e21);
+  --side-on: light-dark(#17464b, #123438);
+  --side-text: #d8f0f1;
+  --side-muted: #9fc9cb;
+  --bg: light-dark(#ffffff, #0f1f24);
+  --surface: light-dark(#ffffff, #142a30);
+  --surface-2: light-dark(#f2f7f8, #1a343b);
+  --row-on: light-dark(#e6f6f7, #1c3d44);
+  --text: light-dark(#0f1f24, #e6f0f1);
+  --muted: light-dark(#52676d, #a3bbc0);
+  --border: light-dark(#d5dfe1, #2b464e);
+  --primary: light-dark(#0f5f66, #85ced1);
+  --on-primary: light-dark(#ffffff, #0f1f24);
+  --success: light-dark(#1f6b4a, #86cdaa);
+  --warning: light-dark(#7a5300, #e8c477);
+  --danger: light-dark(#b3261e, #f2a09a);
+  --radius: 3px;
+}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+/* Plus Jakarta Sans (SIL OFL), servida pelo próprio projeto. */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../fonts/plus-jakarta-sans.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: italic;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../fonts/plus-jakarta-sans-italic.woff2') format('woff2');
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  background: var(--bg);
+  color: var(--text);
+}
+h1, h2, h3 { margin: 0 0 0.5rem; line-height: 1.25; }
+h1 { font-size: 1.125rem; }
+h2 { font-size: 1.375rem; }
+h3 { font-size: 1.0625rem; }
+h2 small, h3 small { color: var(--muted); font-weight: 400; font-size: 0.875rem; }
+p { margin: 0 0 0.75rem; max-width: 75ch; }
+a { color: var(--primary); }
+code { font-family: ui-monospace, Consolas, monospace; }
+
+/* ---------- Estrutura ---------- */
+.app { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100vh; }
+/* Centralizado: em monitores largos, a sobra se divide entre os dois lados. */
+main { width: 100%; max-width: 1360px; margin-inline: auto; padding: 1.75rem 2rem 3rem; }
+
+/* ---------- Menu lateral ---------- */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 1.25rem 0;
+  background: var(--side);
+  color: var(--side-text);
+}
+.brand { padding: 0 1.25rem; }
+.brand h1 { margin: 0; color: #fff; }
+.tabs { display: flex; flex-direction: column; }
+.tabs button {
+  border: 0;
+  border-left: 3px solid transparent;
+  background: none;
+  padding: 0.6rem 1.25rem;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.tabs button:hover { background: var(--side-on); }
+.tabs button[aria-selected='true'] { background: var(--side-on); border-left-color: var(--aqua); color: #fff; font-weight: 600; }
+.nav-timer { float: right; font-variant-numeric: tabular-nums; color: var(--aqua); }
+.countdown { padding: 0 1.25rem; font-size: 0.875rem; color: var(--side-muted); }
+.countdown p { margin: 0 0 0.5rem; }
+.countdown strong { color: #fff; }
+.sidebar .btn { margin: auto 1.25rem 0; }
+.sidebar :focus-visible { outline-color: var(--aqua); outline-offset: -3px; }
+.banner { max-width: none; margin-bottom: 1rem; padding: 1rem; background: var(--surface-2); border: 2px solid var(--warning); }
+
+/* ---------- Telas e seções ---------- */
+.tabpanel { display: none; }
+.tabpanel.is-active { display: flex; flex-direction: column; gap: 1.5rem; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+/* O cronograma ocupa a área toda, sem caixa em volta. */
+#schedule-section { border: 0; padding: 0; background: none; }
+.empty { padding-block: 2.5rem; }
+.step { display: flex; align-items: baseline; gap: 0.65rem; margin-bottom: 1rem; }
+.step > span { color: var(--primary); font-variant-numeric: tabular-nums; }
+
+/* ---------- Formulários ---------- */
+input, select, textarea, button { font: inherit; color: inherit; }
+input[type='number'], input[type='date'], select, textarea {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.7rem;
+}
+textarea { resize: vertical; font-size: 0.9rem; }
+input[type='checkbox'] { flex: none; width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--primary); cursor: pointer; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.field { display: flex; flex-direction: column; justify-content: flex-end; gap: 0.3rem; margin-bottom: 0.85rem; min-width: 0; }
+.field > span, legend { font-size: 0.875rem; font-weight: 600; }
+.field--inline { flex-direction: row; align-items: center; gap: 0.5rem; margin: 0; }
+.field--inline select { width: auto; }
+.row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0 0.85rem; align-items: end; }
+.drop {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.85rem;
+  border: 1px dashed var(--muted);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.drop:hover, .drop.is-over { border-color: var(--primary); background: var(--surface-2); }
+.drop span { color: var(--muted); font-size: 0.875rem; }
+.drop input { max-width: 100%; margin-top: 0.5rem; font-size: 0.875rem; }
+/* Sem isto, o botão nativo herda a cor do texto e some no tema escuro. */
+input[type='file']::file-selector-button {
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: var(--radius);
+  padding: 0.3rem 0.75rem;
+  margin-right: 0.6rem;
+  cursor: pointer;
+}
+fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+.chips { display: flex; flex-wrap: wrap; margin-top: 0.4rem; }
+.chip { cursor: pointer; }
+.chip input { position: absolute; opacity: 0; }
+.chip span {
+  display: block;
+  min-width: 3.25rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  margin-right: -1px;
+  text-align: center;
+  font-size: 0.875rem;
+}
+.chip input:checked + span { background: var(--primary); border-color: var(--primary); color: var(--on-primary); font-weight: 600; }
+.chip input:focus-visible + span { outline: 3px solid var(--primary); outline-offset: 2px; position: relative; }
+.check { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 0.6rem; }
+.hint { font-size: 0.875rem; color: var(--muted); }
+.status { font-size: 0.9rem; }
+.status:empty { display: none; }
+.status--ok { color: var(--success); }
+.status--error { color: var(--danger); }
+.detected summary { cursor: pointer; font-weight: 600; }
+.detected ul { max-height: 16rem; overflow: auto; padding-left: 1.25rem; overflow-wrap: anywhere; }
+
+/* ---------- Botões ---------- */
+.btn {
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.15s;
+}
+.btn:hover:not(:disabled) { background: var(--row-on); }
+.btn--primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.btn--primary:hover:not(:disabled) { background: color-mix(in srgb, var(--primary) 85%, var(--text)); }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.btn--big { width: 100%; margin-top: 0.75rem; padding: 0.75rem; }
+.btn--warning { background: transparent; }
+.btn--danger { color: var(--danger); border-color: var(--danger); }
+.btn--ghost { background: transparent; border-color: var(--side-muted); color: var(--side-text); }
+.btn--ghost:hover:not(:disabled) { background: var(--side-on); }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.buttons--stack { flex-direction: column; align-items: flex-start; margin-bottom: 1.5rem; }
+.buttons--stack .btn { min-width: 14rem; text-align: left; }
+.buttons--stack:last-of-type { margin-bottom: 0; }
+
+/* ---------- Cronograma ---------- */
+/* Flex em vez de grade: a última linha se estica e não sobra célula vazia. */
+.summary { display: flex; flex-wrap: wrap; gap: 1px; margin-block: 0.75rem 0; background: var(--border); border: 1px solid var(--border); }
+.stat { flex: 1 1 120px; display: flex; flex-direction: column; padding: 0.6rem 0.9rem; background: var(--surface); }
+.stat__label { font-size: 0.8rem; color: var(--muted); }
+.stat__value { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+progress { width: 100%; height: 0.4rem; border: 0; appearance: none; background: var(--surface-2); }
+progress::-webkit-progress-bar { background: var(--surface-2); }
+progress::-webkit-progress-value { background: var(--primary); }
+progress::-moz-progress-bar { background: var(--primary); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; margin-bottom: 1.25rem; }
+.day { margin-bottom: 1.5rem; }
+.day h3 { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.25rem; }
+.day h3 small { color: var(--muted); }
+.day--today h3 { color: var(--primary); }
+
+/* Tabela: caixa | assunto | matéria | tempo. */
+.day__head, .card { display: grid; grid-template-columns: 1.15rem minmax(0, 1fr); column-gap: 0.85rem; padding-inline: 0.5rem; }
+.day__head, .card__body { font-size: 0.9rem; }
+.day__head { padding-block: 0.3rem; border-bottom: 2px solid var(--text); color: var(--muted); font-weight: 600; }
+.day__head > div, .card__body { grid-column: 2; display: grid; grid-template-columns: minmax(0, 1fr) 13rem 7.5rem; column-gap: 1rem; min-width: 0; }
+.card { align-items: start; padding-block: 0.55rem; border-bottom: 1px solid var(--border); cursor: pointer; }
+.card:hover { background: var(--row-on); }
+.card__body { overflow-wrap: anywhere; }
+.card__meta { display: none; } /* a data já está no título do dia */
+.card__topic { grid-column: 1; grid-row: 1; }
+.card__subject { grid-column: 2; grid-row: 1; font-weight: 400; }
+.card__subject::before {
+  content: '';
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  margin-right: 0.45rem;
+  background: light-dark(var(--subject, #0f5f66), color-mix(in srgb, var(--subject, #0f5f66) 45%, white));
+}
+.card__time { grid-column: 3; grid-row: 1; font-variant-numeric: tabular-nums; }
+.card--review .card__topic { font-style: italic; }
+.card.is-done .card__topic { color: var(--muted); text-decoration: line-through; }
+.card.is-late .card__time { color: var(--danger); font-weight: 600; }
+#schedule[data-filter='pending'] :is(.card.is-done, .day--done, .week--done) { display: none; }
+
+/* ---------- Importação do edital ---------- */
+.docs, .preview { list-style: none; padding: 0; margin: 0 0 1rem; }
+.docs li, .preview li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.docs span, .preview span { color: var(--muted); }
+.warning { color: var(--warning); font-weight: 600; font-size: 0.9rem; }
+#cargo-preview { margin-bottom: 1rem; }
+/* Aviso de leitura falha ou incompleta, com o caminho alternativo. */
+.help { margin-bottom: 1rem; padding: 1rem 1.25rem; border: 2px solid var(--warning); background: var(--surface-2); }
+.help strong { display: block; margin-bottom: 0.35rem; }
+.help ul, .help ol { margin: 0 0 0.75rem; padding-left: 1.25rem; font-size: 0.9rem; overflow-wrap: anywhere; }
+.help p { margin: 0; font-weight: 600; font-size: 0.9rem; }
+.help .btn { display: inline-block; text-decoration: none; }
+#cargo-preview summary { cursor: pointer; font-weight: 600; }
+
+/* ---------- Fluxo, prévia, hoje e semanas ---------- */
+.review > summary { cursor: pointer; }
+.review > summary h2 { display: inline-flex; margin: 0; }
+.review[open] > summary { margin-bottom: 1rem; }
+.example { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; justify-content: space-between; margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+.example h3 { margin: 0; }
+.example p { margin: 0; color: var(--muted); font-size: 0.875rem; }
+.preview-box { margin-top: 0.75rem; padding: 0.85rem 1rem; background: var(--surface-2); border: 1px solid var(--border); }
+.preview-box p { margin: 0.15rem 0 0; }
+.preview-box .btn { margin-top: 0.6rem; }
+.preview-box--ok { border-color: var(--success); }
+.preview-box--warn { border-color: var(--warning); }
+.today { margin-bottom: 1.5rem; padding: 0.85rem 1rem; background: var(--row-on); }
+.today h3 { margin-bottom: 0.35rem; }
+.today__item { display: flex; gap: 0.85rem; align-items: flex-start; padding: 0.5rem 0; border-top: 1px solid var(--border); cursor: pointer; font-size: 0.9rem; }
+.today__item input { margin-top: 0.15rem; }
+.today__item strong { margin-right: 0.35rem; }
+.week { margin-bottom: 0.5rem; }
+.week > summary { cursor: pointer; padding: 0.6rem 0; border-bottom: 1px solid var(--border); }
+.week > summary strong { margin-right: 0.85rem; }
+.week > summary span { color: var(--muted); font-size: 0.875rem; }
+.week[open] > summary { margin-bottom: 0.85rem; }
+.toast__action { margin-left: 0.75rem; padding: 0.25rem 0.75rem; }
+
+/* ---------- Desempenho ---------- */
+.subject { margin-bottom: 1rem; }
+.subject__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; font-size: 0.9rem; }
+.subject__head span { color: var(--muted); }
+.subject progress::-webkit-progress-value { background: light-dark(var(--subject), color-mix(in srgb, var(--subject) 45%, white)); }
+.subject progress::-moz-progress-bar { background: light-dark(var(--subject), color-mix(in srgb, var(--subject) 45%, white)); }
+.history { list-style: none; padding: 0; margin: 1rem 0 0; }
+.history li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
+.history li.is-pass strong { color: var(--success); }
+.history li.is-fail strong { color: var(--danger); }
+
+/* ---------- Pomodoro, dica, diálogo e avisos ---------- */
+.pomodoro { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.pomodoro .row { width: min(22rem, 100%); }
+.ring {
+  display: grid;
+  place-items: center;
+  width: 13rem;
+  aspect-ratio: 1;
+  margin: 0.75rem 0 1.25rem;
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, var(--surface) 87%, transparent 88%),
+    conic-gradient(var(--primary) var(--done, 0%), var(--surface-2) 0); /* anel de tempo decorrido */
+}
+.pomodoro__display { font-size: 3rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.pomodoro__mode { margin: 0; color: var(--muted); }
+.pomodoro .buttons { margin-bottom: 1.25rem; }
+.pomodoro.is-alert { animation: pulse 0.8s ease-in-out 5; }
+@keyframes pulse { 50% { background: var(--row-on); } }
+
+dialog {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--text);
+  border-radius: var(--radius);
+  max-width: min(420px, 100% - 2rem);
+}
+dialog::backdrop { background: rgb(8 30 33 / 0.6); }
+dialog .buttons { justify-content: flex-end; }
+#confirm-message { white-space: pre-line; overflow-wrap: anywhere; }
+/* Conferência da leitura: rola por dentro, com os botões sempre à mão. */
+.review { width: min(760px, 100vw - 1.5rem); max-width: none; max-height: calc(100dvh - 1.5rem); overflow-y: auto; overflow-wrap: anywhere; }
+.review h2 { margin: 0 0 0.5rem; }
+.suggest { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-bottom: 1rem; }
+.suggest p { flex: 1 1 14rem; margin: 0; font-size: 0.9rem; }
+.suggest__presets { flex-basis: 100%; max-width: 26rem; margin: 0; }
+.routines { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.routines li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; padding: 0.6rem 0; border-top: 1px solid var(--border); }
+.routines li div { flex: 1 1 16rem; }
+.routines li strong, .routines li span { display: block; }
+.review__ok { font-weight: 600; }
+.review__list { list-style: none; margin: 1rem 0 0; padding: 0; }
+.review__item { padding: 0.75rem 0; border-top: 1px solid var(--border); }
+.review__item--warn { border-left: 4px solid var(--warning); padding-left: 0.75rem; }
+.review__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; }
+.review summary { cursor: pointer; padding: 0.35rem 0; font-weight: 600; font-size: 0.9rem; }
+.review pre { max-height: 16rem; overflow: auto; white-space: pre-wrap; margin: 0.25rem 0 0; padding: 0.75rem; background: var(--surface-2); font-size: 0.8rem; }
+.review ol { margin: 0.25rem 0 0; font-size: 0.9rem; }
+.review__actions { position: sticky; bottom: -1rem; background: var(--surface); padding: 0.75rem 0; margin: 0; }
+.toasts { position: fixed; right: 1rem; bottom: 1rem; display: flex; flex-direction: column; gap: 0.5rem; z-index: 10; }
+.toast { max-width: min(360px, 100vw - 2rem); background: var(--side); color: #fff; border-radius: var(--radius); padding: 0.8rem 1rem; }
+.toast--error { background: #9b211b; }
+.toast .btn { background: #fff; color: #0f1f24; border-color: #fff; }
+
+/* ---------- Telas largas: a rotina fica ao lado do edital ---------- */
+@media (min-width: 1300px) {
+  #tab-plan.is-active { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr; align-items: start; }
+  #tab-plan > .panel:last-child { grid-column: 2; grid-row: 1 / span 2; }
+}
+
+/* ---------- Responsivo: o menu vai para o topo ---------- */
+@media (max-width: 860px) {
+  .app { display: block; }
+  .sidebar { position: static; display: contents; }
+  .brand, .countdown, .sidebar .btn { background: var(--side); }
+  .brand { padding: 0.9rem 1rem 0.5rem; }
+  .tabs {
+    flex-direction: row;
+    flex-wrap: wrap; /* os cinco itens ficam à vista, sem rolagem lateral */
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--side);
+    color: var(--side-text);
+  }
+  .tabs button { flex: 1 0 auto; text-align: center; border-left: 0; border-bottom: 3px solid transparent; padding: 0.65rem 0.85rem; }
+  .tabs button[aria-selected='true'] { border-bottom-color: var(--aqua); }
+  .nav-timer { float: none; margin-left: 0.3rem; }
+  .countdown { padding: 0.6rem 1rem 0.1rem; }
+  .sidebar .btn { display: block; width: 100%; margin: 0; border: 0; border-radius: 0; text-align: left; padding: 0.4rem 1rem 0.8rem; font-weight: 400; font-size: 0.875rem; }
+  main { padding: 1.25rem 1rem 3rem; }
+}
+/* Sem largura para quatro colunas, a matéria e o tempo descem para baixo do assunto. */
+@media (max-width: 640px) {
+  .panel { padding: 1.1rem; }
+  #schedule-section { padding: 0; }
+  .day__head { display: none; }
+  .card__body { grid-template-columns: minmax(0, 1fr) auto; }
+  .card__topic { grid-column: 1 / -1; }
+  .card__subject { grid-column: 1; grid-row: 2; color: var(--muted); }
+  .card__time { grid-column: 2; grid-row: 2; color: var(--muted); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pomodoro.is-alert { animation: none; }
+  .btn { transition: none; }
+}
+
+/* ---------- Impressão / salvar em PDF ---------- */
+@media print {
+  @page { margin: 12mm; }
+  :root, :root[data-theme] {
+    color-scheme: light;
+    --bg: #fff;
+    --surface: #fff;
+    --surface-2: #fff;
+    --text: #000;
+    --muted: #333;
+    --border: #999;
+    --primary: #000;
+  }
+  body { font-size: 10pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .no-print, .banner, .btn, .toasts, dialog, progress, .today { display: none !important; }
+  .app { display: block; min-height: 0; }
+  main { max-width: none; padding: 0; }
+  /* Imprime o cronograma mesmo que outra tela esteja aberta. */
+  #tab-schedule { display: block !important; }
+  /* Um dia inteiro na mesma folha: o título nunca fica sozinho no rodapé. */
+  .day { break-inside: avoid; page-break-inside: avoid; }
+  .day h3, .day__head { break-after: avoid; page-break-after: avoid; }
+  .card { break-inside: avoid; page-break-inside: avoid; }
+  /* O PDF sempre traz o cronograma completo, mesmo com filtro ativo na tela. */
+  #schedule[data-filter='pending'] :is(.day--done, .week--done) { display: block; }
+  #schedule[data-filter='pending'] .card.is-done { display: grid; }
+}

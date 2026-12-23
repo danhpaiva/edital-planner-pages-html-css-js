@@ -1,0 +1,39 @@
+{
+  "documentos": [
+    "edital.txt: edital",
+    "edital.txt: outro",
+    "edital.txt: programa",
+    "edital.txt: outro",
+    "edital.txt: outro",
+    "edital.txt: cronograma",
+    "edital.txt: outro"
+  ],
+  "prova": "2027-01-24",
+  "inscricoes": "18/11/2026 a 21/12/2026",
+  "cargos": [
+    {
+      "cargo": "1 GUARDA CIVIL MUNICIPAL",
+      "materias": [
+        "Língua Portuguesa | 12 assuntos ee4deb6ed5 | questões - pontos - peso 10",
+        "Raciocínio Lógico-Matemático | 6 assuntos 1130b65a89 | questões - pontos - peso 5",
+        "Noções de Direito Administrativo | 20 assuntos 6068261212 | questões - pontos - peso 10",
+        "Noções de Direito Constitucional | 25 assuntos 762d7f47c1 | questões - pontos - peso 10",
+        "Noções de Informática | 7 assuntos 54cf4c2aa2 | questões - pontos - peso 5",
+        "Conhecimentos Específicos | 69 assuntos 8e01ad932d | questões - pontos - peso 40"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 1 | mínimo 1",
+        "Raciocínio Lógico-Matemático | 5 × 1 | mínimo 1",
+        "Noções de Direito Administrativo e Constitucional | 20 × 1 | mínimo 1",
+        "Noções de Informática | 5 × 1 | mínimo 1",
+        "Conhecimentos Específicos | 20 × 2 | mínimo 2"
+      ],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital também tem redação ou prova discursiva, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": ""
+    }
+  ]
+}

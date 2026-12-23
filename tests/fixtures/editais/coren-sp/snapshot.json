@@ -1,0 +1,202 @@
+{
+  "documentos": [
+    "edital.txt: edital",
+    "edital.txt: cronograma",
+    "edital.txt: atribuicoes",
+    "edital.txt: outro",
+    "edital.txt: outro"
+  ],
+  "prova": "2027-03-07",
+  "inscricoes": "26/11/2026 a 11/01/2027",
+  "cargos": [
+    {
+      "cargo": "400 ANALISTA CIÊNCIAS DE DADOS E IA",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Língua Inglesa | 17 assuntos 2f551f5586 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 30 assuntos e160efd8e7 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "29089297f0"
+    },
+    {
+      "cargo": "401 ANALISTA DESENVOLVIMENTO DE SISTEMAS",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Língua Inglesa | 17 assuntos 2f551f5586 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 31 assuntos 5ac9e0724e | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "bf7f634efc"
+    },
+    {
+      "cargo": "402 ANALISTA SUPORTE À GESTÃO",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 29 assuntos 844e808e1b | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "57b0df4301"
+    },
+    {
+      "cargo": "403 ANALISTA TÉCNICO",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 32 assuntos 5c76d0bc13 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "79a999f6da"
+    },
+    {
+      "cargo": "200 ASSISTENTE ADMINISTRATIVO",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 22 assuntos 94b3674e8f | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "ad2d51baf7"
+    },
+    {
+      "cargo": "404 AUDITOR",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 44 assuntos b8cff17950 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "565a00a32b"
+    },
+    {
+      "cargo": "405 CONTADOR",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 44 assuntos e1177a5301 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "77b8e335fa"
+    },
+    {
+      "cargo": "406 ENFERMEIRO APOIO ÀS ATIVIDADES FINALÍSTICAS",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 55 assuntos 67ff299d51 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "ebad33fc20"
+    },
+    {
+      "cargo": "407 ENFERMEIRO FISCAL",
+      "materias": [
+        "Língua Portuguesa | 15 assuntos 1ace2a8699 | questões - pontos - peso 13.3",
+        "Raciocínio Lógico e Matemática | 15 assuntos 34a3f3d8e8 | questões - pontos - peso 13.3",
+        "Noções de Informática | 16 assuntos 6ea84a1311 | questões - pontos - peso 13.3",
+        "Noções de Pacote Office e Inteligência Artificial | 12 assuntos 1d2217a192 | questões - pontos - peso 30",
+        "Conhecimentos Específicos | 46 assuntos 49535eba85 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Conhecimentos Básicos | 40 × 1 | mínimo 10",
+        "Conhecimentos Complementares | 30 × 1 | mínimo 8",
+        "Conhecimentos Específicos | 50 × 1 | mínimo 12"
+      ],
+      "regras": "erro true | total mínimo 34 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "O edital informa a quantidade de itens por área, não por matéria: o peso foi dividido igualmente dentro de cada área."
+      ],
+      "atribuicoes": "7382bfb4a8"
+    }
+  ]
+}

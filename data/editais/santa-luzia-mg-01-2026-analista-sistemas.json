@@ -1,0 +1,108 @@
+{
+  "nome": "Prefeitura de Santa Luzia/MG, Edital 01/2026",
+  "cargo": "Analista de Sistemas",
+  "banca": "COTEC/FADENOR",
+  "dataProva": "2027-03-14",
+  "fonte": "Anexos II e IV (conforme a 2ª Retificação)",
+  "partes": [
+    {
+      "materia": "Conhecimentos Específicos",
+      "questoes": 15,
+      "pontos": 4,
+      "assuntos": [
+        "Estruturas de dados lineares e não lineares",
+        "Complexidade de algoritmos",
+        "Paradigmas: programação imperativa e orientada a objetos",
+        "Sistemas operacionais: processos e memória",
+        "Sistemas de arquivos",
+        "Redes de computadores",
+        "Windows 10 e Windows 11",
+        "Computação em nuvem e redes modernas",
+        "Engenharia e desenvolvimento de software",
+        "Metodologias ágeis",
+        "Princípios SOLID",
+        "Testes unitários e de integração",
+        "Desenvolvimento web e tecnologias de front-end",
+        "APIs",
+        "Gestão de código, controle de versões e colaboração",
+        "Virtualização, contêineres e orquestração",
+        "Bancos relacionais: administração, modelagem ER e normalização",
+        "Linguagem SQL",
+        "Bancos de dados NoSQL",
+        "Segurança da informação e políticas de segurança",
+        "Criptografia",
+        "Segurança em redes",
+        "Desenvolvimento seguro",
+        "Controle de acesso e autenticação multifator",
+        "Backup e recuperação de dados",
+        "Cibersegurança, phishing e engenharia social",
+        "LGPD (Lei nº 13.709/2018)",
+        "Gestão de projetos de TI e PMBOK",
+        "Manutenção de hardware e diagnóstico de equipamentos e redes",
+        "Comunicação, ética, legislação de TI e saúde e segurança no trabalho",
+        "Caching e otimização de desempenho",
+        "Programação concorrente e paralela: threads e processos"
+      ]
+    },
+    {
+      "materia": "Língua Portuguesa",
+      "questoes": 10,
+      "pontos": 3,
+      "assuntos": [
+        "Leitura e interpretação de textos e gêneros",
+        "Significação das palavras, denotação e conotação",
+        "Fonologia, divisão silábica e acentuação",
+        "Ortografia (Novo Acordo)",
+        "Estrutura e formação de palavras",
+        "Pontuação",
+        "Classes de palavras",
+        "Conjugação verbal",
+        "Concordância verbal e nominal",
+        "Regência verbal e nominal",
+        "Colocação pronominal",
+        "Crase",
+        "Figuras e funções da linguagem",
+        "Registro formal e informal, coloquialidade e variações linguísticas"
+      ]
+    },
+    {
+      "materia": "Raciocínio Lógico",
+      "questoes": 10,
+      "pontos": 2,
+      "assuntos": [
+        "Lógica proposicional: proposições, tabelas-verdade e equivalências",
+        "Estruturas lógicas e dedução de informações",
+        "Raciocínio verbal, matemático e sequencial; padrões e orientação",
+        "Gráficos e tabelas",
+        "Problemas de lógica, contagem e probabilidade",
+        "Falácias",
+        "Estatística: média, moda, mediana e desvio padrão"
+      ]
+    },
+    {
+      "materia": "Legislação Geral",
+      "questoes": 5,
+      "pontos": 2,
+      "assuntos": [
+        "Constituição Federal: arts. 1º ao 5º, 29 a 31 e 37 a 41",
+        "Lei Orgânica do Município de Santa Luzia (nº 1/2000)",
+        "Estatuto dos Servidores (Lei nº 1.474/1991)",
+        "Plano de Carreira (LC nº 4.737/2024)",
+        "Organização Administrativa da Prefeitura (LC nº 4.570/2023)",
+        "Processo administrativo municipal (Lei nº 4.055/2019)"
+      ]
+    },
+    {
+      "materia": "Redação",
+      "questoes": 1,
+      "pontos": 20,
+      "discursiva": true,
+      "assuntos": [
+        "Estrutura do texto dissertativo-argumentativo (sugestão)",
+        "Coesão e coerência (sugestão)",
+        "Treino de redação cronometrada 1 (sugestão)",
+        "Treino de redação cronometrada 2 (sugestão)"
+      ]
+    }
+  ]
+}
