@@ -160,7 +160,7 @@ A cobertura é uma verificação local; o CI roda apenas os testes.
 
 ### Regressão com editais reais
 
-[`tests/fixtures/editais`](tests/fixtures/editais) guarda o texto que o site extraiu de sete editais publicados. [`tests/editais.test.mjs`](tests/editais.test.mjs) confere, em cada um, fatos verificados no PDF (cargos, datas, questões) e compara todos os cargos com um retrato (`snapshot.json`). Assim, o ajuste de um leitor que quebre outra banca falha na hora.
+[`tests/fixtures/editais`](tests/fixtures/editais) guarda o texto que o site extraiu de oito editais publicados. [`tests/editais.test.mjs`](tests/editais.test.mjs) confere, em cada um, fatos verificados no PDF (cargos, datas, questões) e compara todos os cargos com um retrato (`snapshot.json`). Assim, o ajuste de um leitor que quebre outra banca falha na hora.
 
 Se a mudança no resultado for intencional, atualize os retratos e revise o diff antes de commitar:
 
@@ -204,6 +204,7 @@ HTML5, CSS3 e JavaScript (ES Modules), sem frameworks. A única dependência ext
 │   │   ├── numbered.js      formato com um cargo e matérias numeradas
 │   │   ├── outline.js       formato com o programa numerado no próprio edital
 │   │   ├── review.js        conferência da leitura
+│   │   ├── schooling.js     formato dividido por escolaridade
 │   │   ├── tables.js        formato com quadro de disciplinas por cargo
 │   │   ├── template.js      modelo .txt padrão
 │   │   └── text.js          texto corrido em assuntos
@@ -233,7 +234,7 @@ Os arquivos são processados no próprio navegador e não são enviados a servid
 
 ## Limitações conhecidas
 
-- O importador usa regras, sem IA, e reconhece seis formatos:
+- O importador usa regras, sem IA, e reconhece sete formatos:
 
   | Formato | Como o edital se organiza | Testado com |
   |---|---|---|
@@ -243,6 +244,7 @@ Os arquivos são processados no próprio navegador e não são enviados a servid
   | Quadros | "QUADRO I" com as disciplinas de cada cargo e, no programa, "CONHECIMENTOS ESPECÍFICOS DOS CARGOS" | Instituto Consulplan, Câmara de Belo Horizonte |
   | Numeração | Programa no corpo do edital (`18.2.4.1 CARGO (CÓDIGO 200)`), prova dividida em áreas, inclusive certo ou errado | Instituto Quadrix, Coren-SP |
   | Áreas | "CONHECIMENTOS GERAIS" e "ESPECÍFICOS", matérias em títulos com ":" e quadro de questões e pesos | IDIB, Guarda Civil de Angra dos Reis |
+  | Escolaridade | "ENSINO SUPERIOR: cargos", matérias em `1. NOME:` e um bloco `4.3 CARGO` por cargo | Prefeitura de Corumbaíba/GO |
 
   Para outros formatos, use o [modelo `.txt`](#modelo-txt-padrão). Um novo formato entra como um leitor em `js/edital/`.
 - PDFs digitalizados (apenas imagem) não são lidos.

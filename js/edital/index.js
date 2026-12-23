@@ -7,12 +7,13 @@ import * as markers from './markers.js';
 import * as levels from './levels.js';
 import * as numbered from './numbered.js';
 import * as outline from './outline.js';
+import * as schooling from './schooling.js';
 import * as tables from './tables.js';
 import { isTemplate, parseTemplate } from './template.js';
 
 export { splitTopics, titleCase } from './text.js';
 
-const LAYOUTS = [markers, levels, tables, outline, areas, numbered];
+const LAYOUTS = [markers, schooling, levels, tables, outline, areas, numbered];
 
 export const DOC_LABELS = {
   edital: 'Edital principal',
@@ -95,6 +96,8 @@ const ENROLLMENT_SENTENCE = new RegExp(`inscrições se realizarão[^;]{0,200}?d
 const longToISO = (day, month, year) => `${year}-${String(MONTHS.indexOf(month.toLowerCase()) + 1).padStart(2, '0')}-${day.padStart(2, '0')}`;
 const brazilian = (iso) => iso.split('-').reverse().join('/');
 
+// "O período das inscrições será de 04/01/2027 a 26/01/2027".
+const ENROLLMENT_STATED = /período d[ae]s? inscriç(?:ão|ões) será de (\d{2}\/\d{2}\/\d{4}) a (\d{2}\/\d{2}\/\d{4})/i;
 const DATE = /(\d{2})\/(\d{2})\/(\d{4})/;
 const DATE_RANGE = /(\d{2}\/\d{2}\/\d{4}) a (\d{2}\/\d{2}\/\d{4})/;
 const toISO = ([, d, m, y]) => `${y}-${m}-${d}`;
@@ -131,15 +134,16 @@ function findDates(docs) {
     }
     return null;
   };
-  const exam2 = exam ? null : nearby(/^Aplicação das? provas?\b/, 0, 6, DATE);
+  const exam2 = exam ? null : nearby(/^(?:Aplicação|Realização) das? provas?\b/, 0, 6, DATE);
   const period2 = period ? null : nearby(/^(\d+ )?Período (de|para) solicitação de inscrição\b/i, 2, 3, DATE_RANGE);
   const prose = schedule.join(' ');
   const written = prose.match(EXAM_SENTENCE);
   const enrolled = prose.match(ENROLLMENT_SENTENCE);
+  const stated = prose.match(ENROLLMENT_STATED);
   return {
     examDate: exam ? toISO(exam.match(DATE)) : exam2 ? toISO(exam2) : written ? longToISO(...written.slice(1, 4)) : '',
-    enrollment: period ?? period2
-      ? `${(period ?? period2)[1]} a ${(period ?? period2)[2]}`
+    enrollment: period ?? period2 ?? stated
+      ? `${(period ?? period2 ?? stated)[1]} a ${(period ?? period2 ?? stated)[2]}`
       : enrolled ? `${brazilian(longToISO(...enrolled.slice(1, 4)))} a ${brazilian(longToISO(...enrolled.slice(4, 7)))}` : '',
   };
 }

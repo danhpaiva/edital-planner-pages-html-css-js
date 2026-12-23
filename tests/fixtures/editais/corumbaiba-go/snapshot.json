@@ -1,0 +1,911 @@
+{
+  "documentos": [
+    "edital.txt: edital",
+    "edital.txt: cronograma",
+    "edital.txt: programa",
+    "edital.txt: atribuicoes",
+    "edital.txt: outro",
+    "edital.txt: outro",
+    "edital.txt: outro"
+  ],
+  "prova": "2027-03-07",
+  "inscricoes": "04/01/2027 a 26/01/2027",
+  "cargos": [
+    {
+      "cargo": "1 AGENTE DE VIGILÂNCIA",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "c3aa130171"
+    },
+    {
+      "cargo": "2 AUXILIAR DE OBRAS E SERVIÇOS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "e024103655"
+    },
+    {
+      "cargo": "3 AUXILIAR DE SERVIÇOS GERAIS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "9e10c276a3"
+    },
+    {
+      "cargo": "4 GARI",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "2894d7babb"
+    },
+    {
+      "cargo": "5 MOTORISTA DE VEÍCULOS PESADOS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "cc52d72b3d"
+    },
+    {
+      "cargo": "6 OFICIAL DE OBRAS E SERVIÇOS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "8b33989a1f"
+    },
+    {
+      "cargo": "7 OFICIAL DE SERVIÇOS GERAIS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4ad51f9227"
+    },
+    {
+      "cargo": "8 OPERADOR DE MÁQUINAS PESADAS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "195de7f9dc"
+    },
+    {
+      "cargo": "9 SERVENTE DE PEDREIRO",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos f08d147898 | questões - pontos - peso 21",
+        "Matemática | 7 assuntos 58305cbf91 | questões - pontos - peso 21",
+        "Conhecimentos Gerais | 14 assuntos e4cdf9f857 | questões - pontos - peso 18",
+        "Conhecimentos Específicos e Legislação | 9 assuntos c966022d34 | questões - pontos - peso 20"
+      ],
+      "prova": [
+        "Língua Portuguesa | 7 × 3 | mínimo -",
+        "Matemática | 7 × 3 | mínimo -",
+        "Conhecimentos Gerais | 6 × 3 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 5 × 4 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "58f23c8cda"
+    },
+    {
+      "cargo": "10 AUXILIAR ADMINISTRATIVO",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 23 assuntos a35bc0c7ec | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "f5e7d43254"
+    },
+    {
+      "cargo": "11 AUXILIAR DE SERVIÇOS EDUCACIONAIS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 29 assuntos 07ef46d8f9 | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "3db1088a84"
+    },
+    {
+      "cargo": "12 ELETRICISTA",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 26 assuntos f561c41622 | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "83c0203e98"
+    },
+    {
+      "cargo": "13 ENCANADOR",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 27 assuntos 58f15d3db2 | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "fed41b6fa5"
+    },
+    {
+      "cargo": "14 MECÂNICO DE MÁQUINAS E VEÍCULOS",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 27 assuntos 9163c519ea | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "b4e612fbff"
+    },
+    {
+      "cargo": "15 RECEPCIONISTA",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 22 assuntos da08866331 | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "3b8fc1237b"
+    },
+    {
+      "cargo": "16 SOLDADOR",
+      "materias": [
+        "Língua Portuguesa | 11 assuntos 84d364f006 | questões - pontos - peso 30",
+        "Matemática | 9 assuntos 4279e7f8d0 | questões - pontos - peso 10",
+        "Conhecimentos Gerais | 14 assuntos 9c2c91588c | questões - pontos - peso 10",
+        "Conhecimentos Específicos e Legislação | 25 assuntos 4f12ae8f06 | questões - pontos - peso 30"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 3 | mínimo -",
+        "Matemática | 5 × 2 | mínimo -",
+        "Conhecimentos Gerais | 5 × 2 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 10 × 3 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 20 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "9b84415ed5"
+    },
+    {
+      "cargo": "17 AGENTE ADMINISTRATIVO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 32 assuntos d8f150af54 | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4142256cbe"
+    },
+    {
+      "cargo": "18 AGENTE COMUNITÁRIO DE SAÚDE (ACS)",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 36 assuntos 0aa6735806 | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "be6d055728"
+    },
+    {
+      "cargo": "19 AUXILIAR DE SAÚDE BUCAL",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 36 assuntos 72d9dd2b7f | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "35ddd063e4"
+    },
+    {
+      "cargo": "20 CUIDADOR DE IDOSOS",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 34 assuntos a44c743bc5 | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "34d0209091"
+    },
+    {
+      "cargo": "21 FISCAL DE POSTURAS, EDIFICAÇÕES E MEIO AMBIENTE",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 45 assuntos c4cbdf5ace | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "414441cdb9"
+    },
+    {
+      "cargo": "22 FISCAL DE TRIBUTOS",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 48 assuntos 13a8d18132 | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "964f6b99ce"
+    },
+    {
+      "cargo": "23 TÉCNICO DE ENFERMAGEM",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 49 assuntos 44ef540e18 | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "aae8a9cd14"
+    },
+    {
+      "cargo": "24 TÉCNICO EM RADIOLOGIA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 5",
+        "Noções de Informática | 10 assuntos 67cd4d554c | questões - pontos - peso 5",
+        "Conhecimentos Específicos e Legislação | 34 assuntos 24c6a3786c | questões - pontos - peso 45"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 15 × 3 | mínimo -",
+        "Conhecimentos Gerais e Noções de Informática | 5 × 2 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 25 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "dfad5d43e9"
+    },
+    {
+      "cargo": "25 ASSISTENTE SOCIAL",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 47 assuntos 6f5b924d31 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "be6e20441e"
+    },
+    {
+      "cargo": "26 BIOMÉDICO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 41 assuntos e1592fd953 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "dd17da6e93"
+    },
+    {
+      "cargo": "27 ENFERMEIRO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 52 assuntos 67d9db9f7e | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "c2c3288401"
+    },
+    {
+      "cargo": "28 ENFERMEIRO PADRÃO - PSF",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 54 assuntos cebadc59ef | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "0fa7774ce0"
+    },
+    {
+      "cargo": "29 ENGENHEIRO AMBIENTAL",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 57 assuntos e069849f17 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "f919f546b7"
+    },
+    {
+      "cargo": "30 FARMACÊUTICO-BIOQUÍMICO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 43 assuntos 230b1403b9 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "73222bef39"
+    },
+    {
+      "cargo": "31 FISIOTERAPEUTA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 41 assuntos 425a1de62b | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "d7c89203c2"
+    },
+    {
+      "cargo": "32 FONOAUDIÓLOGO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 46 assuntos f88a20a22f | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "d967aedac9"
+    },
+    {
+      "cargo": "33 MÉDICO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 52 assuntos e164a0e4b6 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "9360c43fa9"
+    },
+    {
+      "cargo": "34 MÉDICO CLÍNICO GERAL/ESF RURAL",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 58 assuntos 1038464321 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "645829a940"
+    },
+    {
+      "cargo": "35 MÉDICO - PSF",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 53 assuntos 052c74806e | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a76843e8c4"
+    },
+    {
+      "cargo": "36 MÉDICO VETERINÁRIO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 54 assuntos f0b82b35eb | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "64ae5c78a6"
+    },
+    {
+      "cargo": "37 NUTRICIONISTA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 52 assuntos 2b51c5b8ab | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "6fca445aa0"
+    },
+    {
+      "cargo": "38 ODONTÓLOGO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 53 assuntos 1228a29845 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4fea3bcd94"
+    },
+    {
+      "cargo": "39 PROFESSOR CIÊNCIAS/BIOLOGIA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 108 assuntos bbda7d1fac | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "Há prova de redação para professor, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": "49cf8732fe"
+    },
+    {
+      "cargo": "40 PROFESSOR EDUCAÇÃO FÍSICA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 83 assuntos 9e662b37a3 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "Há prova de redação para professor, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": "cf7f4e0f2c"
+    },
+    {
+      "cargo": "41 PROFESSOR HISTÓRIA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 105 assuntos 670bfd2cd4 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "Há prova de redação para professor, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": "6c6492635e"
+    },
+    {
+      "cargo": "42 PROFESSOR LETRAS - PORTUGUÊS/INGLÊS",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 82 assuntos 73432a4b3f | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "Há prova de redação para professor, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": "34998b3dfd"
+    },
+    {
+      "cargo": "43 PROFESSOR MATEMÁTICA",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 85 assuntos e90ccd838d | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "Há prova de redação para professor, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": "6be900570a"
+    },
+    {
+      "cargo": "44 PROFESSOR PEDAGOGIA/NORMAL SUPERIOR/EDUCAÇÃO INFANTIL",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 72 assuntos c76fe91458 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "Há prova de redação para professor, que não entra no plano: reserve um tempo para treinar."
+      ],
+      "atribuicoes": "712dfafc19"
+    },
+    {
+      "cargo": "45 PSICÓLOGO",
+      "materias": [
+        "Língua Portuguesa | 25 assuntos c1b2b34918 | questões - pontos - peso 20",
+        "Matemática | 18 assuntos a5e929e9ba | questões - pontos - peso 5",
+        "Conhecimentos Gerais | 14 assuntos 3eb12a1707 | questões - pontos - peso 2.5",
+        "Noções Básicas de Informática | 13 assuntos ecb13e3ff4 | questões - pontos - peso 2.5",
+        "Conhecimentos Específicos e Legislação | 37 assuntos 6edd3260d3 | questões - pontos - peso 50"
+      ],
+      "prova": [
+        "Língua Portuguesa | 10 × 2 | mínimo -",
+        "Matemática | 5 × 1 | mínimo -",
+        "Conhecimentos Específicos e Legislação | 20 × 2.5 | mínimo -",
+        "Conhecimentos Gerais e Noções Básicas de Informática | 5 × 1 | mínimo -"
+      ],
+      "regras": "erro false | total mínimo 30 | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a1249407fc"
+    }
+  ]
+}

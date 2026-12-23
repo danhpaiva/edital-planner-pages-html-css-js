@@ -24,6 +24,7 @@ const FACTS = {
   'sao-goncalo-rj': { cargos: 2, examDate: '2027-01-24', enrollment: '28/09/2026 a 18/11/2026' },
   'camara-bh-mg': { cargos: 17, examDate: '2024-04-28', enrollment: '19/02/2024 a 19/03/2024', questions: 60 },
   'coren-sp': { cargos: 9, examDate: '2027-03-07', enrollment: '26/11/2026 a 11/01/2027', points: 120 },
+  'corumbaiba-go': { cargos: 45, examDate: '2027-03-07', enrollment: '04/01/2027 a 26/01/2027' },
   'angra-dos-reis-rj': { cargos: 1, examDate: '2027-01-24', enrollment: '18/11/2026 a 21/12/2026', questions: 60, points: 80 },
 };
 
@@ -98,3 +99,22 @@ for (const [folder, facts] of Object.entries(FACTS)) {
     });
   });
 }
+
+test('Corumbaíba: o cargo de Enfermeiro confere com o quadro do PDF', () => {
+  const { plans } = load('corumbaiba-go');
+  const { plan } = plans.find((p) => p.cargo.name === 'ENFERMEIRO');
+  assert.deepEqual(plan.parts.map((p) => [p.name, p.questions, p.points]), [
+    ['Língua Portuguesa', 10, 2],
+    ['Matemática', 5, 1],
+    ['Conhecimentos Específicos e Legislação', 20, 2.5],
+    ['Conhecimentos Gerais e Noções Básicas de Informática', 5, 1],
+  ]);
+  assert.equal(plan.minTotal, 30);
+  const specific = plan.subjects.at(-1).topics.join(' ');
+  for (const start of ['Estatuto dos Servidores', 'Exercício profissional da Enfermagem', 'Registros e proteção de dados', 'LGPD']) {
+    assert.ok(specific.includes(start), start);
+  }
+  assert.ok(!specific.includes('Deverão ser observadas'));
+  // Nada do cargo vizinho.
+  assert.ok(!specific.includes('população adscrita'));
+});
