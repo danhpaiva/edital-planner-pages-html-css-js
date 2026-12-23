@@ -76,6 +76,10 @@ A primeira linha identifica o formato. O que o leitor não entender aparece como
 
 Quando um edital não é reconhecido, um arquivo não abre ou a leitura fica incompleta, o site explica o que houve e oferece o modelo para baixar.
 
+### Colando o texto por matéria
+
+Em **Montar plano → Colar o texto por matéria**, copie do PDF os assuntos de cada matéria e cole. O site separa os assuntos; questões, pontos e data são informados por você. Funciona com qualquer banca, sem enviar nada para fora, e o rascunho fica salvo no navegador. Colar de novo com o mesmo nome soma o texto, o que serve para juntar o conteúdo comum ao da área.
+
 ### Convertendo com uma IA
 
 O mesmo aviso tem o botão **Copiar instruções para a IA**. Cole o texto num assistente, anexe o edital, diga o cargo (ou escolha na lista que a IA apresentar) e salve a resposta como `.txt`. Ao enviar o `.txt` **junto com o PDF original**, a tela de conferência aponta os assuntos que não aparecem no edital. Ela não detecta o que a IA deixou de fora, e o edital é enviado ao serviço que você escolher.

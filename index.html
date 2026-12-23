@@ -19,6 +19,7 @@
   <link rel="modulepreload" href="js/edital/index.js">
   <link rel="modulepreload" href="js/edital/schooling.js">
   <link rel="modulepreload" href="js/edital/areas.js">
+  <link rel="modulepreload" href="js/edital/paste.js">
   <link rel="modulepreload" href="js/edital/review.js">
   <link rel="modulepreload" href="js/edital/levels.js">
   <link rel="modulepreload" href="js/edital/markers.js">
@@ -32,6 +33,7 @@
   <link rel="modulepreload" href="js/ui/dom.js">
   <link rel="modulepreload" href="js/ui/generator.js">
   <link rel="modulepreload" href="js/ui/importer.js">
+  <link rel="modulepreload" href="js/ui/paste.js">
   <link rel="modulepreload" href="js/ui/import-help.js">
   <link rel="modulepreload" href="js/ui/ai-prompt.js">
   <link rel="modulepreload" href="js/ui/review.js">
@@ -95,6 +97,14 @@
               <button type="button" id="apply-cargo" class="btn btn--primary" disabled>Conferir e montar plano</button>
               <button type="button" id="clear-edital" class="btn">Limpar arquivos</button>
             </div>
+          </div>
+
+          <div class="example">
+            <div>
+              <h3>Ou cole o texto do edital, matéria por matéria</h3>
+              <p>Para qualquer banca: você escolhe os trechos, o site separa os assuntos.</p>
+            </div>
+            <button type="button" id="open-paste" class="btn">Colar o texto por matéria</button>
           </div>
 
           <div class="example">
@@ -339,6 +349,33 @@
         <button class="btn btn--primary" value="ok">Montar plano</button>
       </div>
     </form>
+  </dialog>
+
+  <dialog id="paste-dialog" class="review" aria-labelledby="paste-title">
+    <h2 id="paste-title">Colar o texto por matéria</h2>
+    <p>No PDF do edital, copie os assuntos de uma matéria e cole abaixo. Repita para cada matéria do seu cargo, sem esquecer o conteúdo comum.</p>
+    <div class="row">
+      <label class="field"><span>Cargo</span><input type="text" id="paste-cargo"></label>
+      <label class="field"><span>Data da prova</span><input type="date" id="paste-date"></label>
+    </div>
+    <label class="check"><input type="checkbox" id="paste-nozero"><span>Zerar uma matéria elimina</span></label>
+    <ul id="paste-list" class="review__list"></ul>
+    <fieldset class="paste__form">
+      <legend>Nova matéria</legend>
+      <label class="field"><span>Nome da matéria</span><input type="text" id="paste-subject"></label>
+      <div class="row">
+        <label class="field"><span>Questões (opcional)</span><input type="number" id="paste-questions" min="1" max="200" step="1"></label>
+        <label class="field"><span>Pontos por questão (opcional)</span><input type="number" id="paste-points" min="0.1" max="100" step="0.1"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="paste-essay"><span>É redação ou prova discursiva</span></label>
+      <label class="field"><span>Texto copiado do edital</span><textarea id="paste-text" rows="6"></textarea></label>
+      <p id="paste-count" role="status"></p>
+      <button type="button" id="paste-add" class="btn">Adicionar matéria</button>
+    </fieldset>
+    <div class="buttons review__actions">
+      <button type="button" id="paste-close" class="btn">Fechar</button>
+      <button type="button" id="paste-apply" class="btn btn--primary" disabled>Montar plano</button>
+    </div>
   </dialog>
 
   <div id="toasts" class="toasts" aria-live="polite"></div>

@@ -1,6 +1,8 @@
 // Persistência em localStorage e validação do estado (usada também na importação de backup).
 
 const STORAGE_KEY = 'edital-planner-pages:v1';
+/** Rascunho da colagem por matéria. */
+export const PASTE_KEY = 'edital-planner-pages:paste';
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export function defaultState() {
@@ -150,6 +152,7 @@ export function saveState(state) {
 export function clearState() {
   try {
     localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(PASTE_KEY);
   } catch (error) {
     console.warn('Não foi possível limpar os dados:', error);
   }

@@ -114,3 +114,41 @@ test('redação sem nota não anula o peso das outras matérias', async () => {
   ].join('\n'));
   assert.equal($('#subjects-text').value, 'Português (peso 10)\nEspecíficos (peso 40)\nRedação');
 });
+
+// O formato que um assistente devolveu de verdade: matérias primeiro, assuntos depois, pontos totais.
+const loose = [
+  'EDITAL PLANNER', 'CONCURSO: Polícia', 'CARGO: Perito', 'ÁREA: 4 – Informática', 'DATA DA PROVA: 24/01/2027',
+  'MATÉRIAS E QUANTIDADE DE QUESTÕES',
+  'MATÉRIA: Língua Portuguesa | 6 questões | 6 pontos | objetiva',
+  'MATÉRIA: Realidade do Estado do Acre (art. 20 da lei) | 4 questões | 4 pontos | objetiva',
+  'MATÉRIA: Conhecimentos Específicos | 60 questões | 120 pontos | objetiva',
+  'MATÉRIA: Redação | 1 questão | 40 pontos | discursiva',
+  'TOTAL: 70 questões objetivas | 130 pontos objetivos | 40 pontos discursivos',
+  'ZERAR MATÉRIA ELIMINA: sim', 'CONTEÚDO PROGRAMÁTICO',
+  'LÍNGUA PORTUGUESA', '* Crase.', '* Pontuação.',
+  'REALIDADE DO ESTADO DO ACRE', '* Revolução Acreana.',
+  'CONHECIMENTOS ESPECÍFICOS – ÁREA 4: INFORMÁTICA', '* Redes.',
+  'REDAÇÃO', 'MATÉRIA: Redação | 1 questão | 40 pontos | discursiva', 'Redação sobre o tema.', '* Tema da carreira.',
+  'CONFERÊNCIA', '* Total de questões: 70',
+].join('\n');
+
+test('entende assuntos sob títulos, pontos totais e resumo no fim', () => {
+  const analysis = analyzeDocuments([{ name: 'r.txt', text: loose }]);
+  const plan = buildCargoPlan(analysis, analysis.cargos[0].code);
+  assert.equal(analysis.cargos[0].name, 'Perito, área 4 – Informática');
+  assert.deepEqual(plan.subjects.map((s) => [s.topics.length, s.questions, s.points]), [
+    [2, 6, 1], [1, 4, 1], [1, 60, 2], [1, 1, 40],
+  ]);
+  assert.equal(plan.noZero, true);
+  assert.deepEqual(plan.warnings, [
+    'Linha ignorada: "Redação sobre o tema.".',
+    'Os pontos vieram como total de cada matéria; converti para pontos por questão. Confira.',
+  ]);
+});
+
+test('sem a linha de total, pontos iguais às questões geram só um aviso', () => {
+  const analysis = analyzeDocuments([{ name: 'r.txt', text: loose.replace(/\nTOTAL:.*\n/, '\n') }]);
+  const plan = buildCargoPlan(analysis, analysis.cargos[0].code);
+  assert.equal(plan.subjects[0].points, 6);
+  assert.match(plan.warnings.join(), /confira se são pontos por questão/);
+});
