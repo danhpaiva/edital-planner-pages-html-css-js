@@ -11,6 +11,9 @@ Regras:
 - Use somente o que está escrito no edital. Não invente, não complete e não resuma.
 - Copie cada assunto com as mesmas palavras do edital, um por linha, começando com "- ".
 - Inclua todas as matérias da prova do meu cargo, inclusive as comuns a todos os cargos.
+- Procure também o conteúdo comum a um grupo de cargos ou a todas as áreas do cargo (por exemplo, "comum a todas as áreas de Perito"): ele vem antes do conteúdo da área e tem de entrar na matéria correspondente, sem faltar nada.
+- "pontos" é o valor de CADA QUESTÃO, não o total da matéria. Se o quadro mostrar 60 questões, peso 2 e 120 pontos, escreva "60 questões | 2 pontos".
+- Escreva os assuntos logo abaixo da linha MATÉRIA de cada um. Não crie lista separada de matérias, seção de conteúdo, totais nem resumo de conferência.
 - Se o edital não informar questões ou pontos, deixe de fora. Não estime.
 - Se uma linha do quadro de provas juntar duas ou mais matérias, escreva uma só MATÉRIA com os nomes juntos e os assuntos de todas.
 - Antes de responder, confira se a soma das questões é o total que o edital declara para o meu cargo.

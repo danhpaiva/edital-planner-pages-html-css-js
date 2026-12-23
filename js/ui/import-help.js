@@ -8,7 +8,7 @@ const STEPS = [
   'Copie as instruções, cole num assistente de IA, anexe o edital e diga o seu cargo (se não disser, a IA lista os cargos para você escolher). O edital vai para o serviço que você escolher.',
   'Salve a resposta num arquivo .txt.',
   'Envie o .txt no campo acima sem limpar os arquivos, para o site comparar a resposta com o edital.',
-  'Se preferir, baixe o modelo e preencha à mão.',
+  'Sem IA: use "Colar o texto por matéria", logo abaixo. Ou baixe o modelo e preencha à mão.',
 ];
 
 /**

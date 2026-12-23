@@ -130,7 +130,7 @@ async function reviewAndApply() {
 }
 
 /** Preenche os campos de revisão, a data da prova e o simulado. */
-async function applyPlan(plan, name) {
+export async function applyPlan(plan, name) {
   if (state.subjectsText.trim() || state.topicsText.trim()) {
     const ok = await confirmAction('Substituir as matérias e assuntos atuais por este edital?', 'Substituir');
     if (!ok) return;

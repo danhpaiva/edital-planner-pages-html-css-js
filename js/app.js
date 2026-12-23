@@ -4,6 +4,7 @@ import { state, onStateReplaced } from './ui/store.js';
 import * as backup from './ui/backup.js';
 import * as generator from './ui/generator.js';
 import * as importer from './ui/importer.js';
+import * as paste from './ui/paste.js';
 import * as performance from './ui/performance.js';
 import * as pomodoro from './ui/pomodoro.js';
 import * as preview from './ui/preview.js';
@@ -27,7 +28,7 @@ function renderAll() {
   pomodoro.resetTimer('focus');
 }
 
-[backup, generator, importer, performance, pomodoro, schedule, subjects, tabs, theme, tips, preview]
+[backup, generator, importer, paste, performance, pomodoro, schedule, subjects, tabs, theme, tips, preview]
   .forEach((module) => module.init());
 onStateReplaced(renderAll);
 renderAll();
