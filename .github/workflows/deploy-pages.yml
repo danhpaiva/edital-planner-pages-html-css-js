@@ -39,7 +39,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -54,5 +54,17 @@ jobs:
         with:
           path: _site
 
+      # O GitHub às vezes ainda não enxerga o pacote recém-enviado ("No artifacts named
+      # github-pages"). Nesse caso, espera um pouco e publica de novo; se falhar outra vez, o job falha.
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Aguardar antes de tentar de novo
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publicar (segunda tentativa)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
