@@ -136,9 +136,10 @@ async function applyPlan(plan, name) {
     if (!ok) return;
   }
   const weightOf = (s) => s.weight ?? (s.questions && s.points ? s.questions * s.points : null);
-  const weighted = plan.subjects.every(weightOf);
+  // A redação sem nota não pode anular o peso das outras; sem peso próprio, ela recebe o tempo médio.
+  const weighted = plan.subjects.filter((s) => !s.essay).every(weightOf);
   state.subjectsText = plan.subjects
-    .map((s) => (weighted ? `${s.name} (peso ${weightOf(s)})` : s.name))
+    .map((s) => (weighted && weightOf(s) ? `${s.name} (peso ${weightOf(s)})` : s.name))
     .join('\n');
   state.topicsText = plan.subjects
     .filter((s) => s.topics.length)

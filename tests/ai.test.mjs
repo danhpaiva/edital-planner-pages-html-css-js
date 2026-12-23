@@ -35,6 +35,7 @@ test('as instruções ensinam o formato que o site lê', () => {
   assert.equal(analysis.cargos.length, 1);
   assert.equal(buildCargoPlan(analysis, analysis.cargos[0].code).subjects[0].topics.length, 2);
   assert.match(AI_PROMPT, /Não invente/);
+  assert.match(AI_PROMPT, /Liste todos os cargos do edital/);
 });
 
 test('resposta fiel passa, mesmo cercada por marcação de código e com redação um pouco diferente', () => {
@@ -76,4 +77,40 @@ test('botão copia o pedido; sem permissão, mostra o texto para copiar', async 
   button.click();
   await until(() => box.querySelector('textarea'), 'texto à mão');
   assert.equal(box.querySelector('textarea').value, AI_PROMPT);
+});
+
+test('redação sem nota avisa; matéria sem número avisa que os pesos caem', () => {
+  const file = { name: 'r.txt', text: [
+    'EDITAL PLANNER', 'CARGO: Professor',
+    'MATÉRIA: Português | 10 questões | 1 ponto', '- Crase',
+    'MATÉRIA: Legislação', '- Estatuto',
+    'MATÉRIA: Redação | discursiva', '- Tema atual',
+  ].join('\n') };
+  const analysis = analyzeDocuments([file]);
+  const warnings = buildCargoPlan(analysis, analysis.cargos[0].code).warnings.join(' ');
+  assert.match(warnings, /"Redação" está sem a nota máxima/);
+  assert.match(warnings, /"Legislação" está sem questões ou pontos: o plano não usa os pesos/);
+});
+
+test('redação sem nota não anula o peso das outras matérias', async () => {
+  await import('../js/app.js');
+  const send = async (content) => {
+    $('#clear-edital').click();
+    $('#edital-files').files = [new File([content], 'r.txt')];
+    $('#edital-files').fire('change');
+    await until(() => $('#cargo-select').children.length > 1 && !$('#edital-status').textContent.startsWith('Lendo'), 'leitura');
+    $('#cargo-select').value = $('#cargo-select').children[1].value;
+    $('#cargo-select').fire('change');
+    $('#apply-cargo').click();
+    await until(() => $('#review-dialog').open, 'conferência');
+    $('#review-dialog').close('ok');
+    await until(() => $('#subjects-text').value.includes('Redação'), 'plano');
+  };
+  await send([
+    'EDITAL PLANNER', 'CARGO: Professor',
+    'MATÉRIA: Português | 10 questões | 1 ponto', '- Crase',
+    'MATÉRIA: Específicos | 20 questões | 2 pontos', '- Didática',
+    'MATÉRIA: Redação | discursiva', '- Tema atual',
+  ].join('\n'));
+  assert.equal($('#subjects-text').value, 'Português (peso 10)\nEspecíficos (peso 40)\nRedação');
 });

@@ -3,7 +3,9 @@ import { el, notify } from './dom.js';
 
 export const AI_PROMPT = `Converta o edital de concurso em anexo para o formato de texto abaixo.
 
-Antes de começar, pergunte qual é o meu cargo, se eu ainda não disse.
+Antes de converter, se eu ainda não disse o meu cargo:
+1. Liste todos os cargos do edital, numerados e agrupados por escolaridade, sem omitir nenhum.
+2. Pergunte qual deles é o meu e espere a minha resposta antes de continuar.
 
 Regras:
 - Use somente o que está escrito no edital. Não invente, não complete e não resuma.
@@ -14,7 +16,7 @@ Regras:
 - Antes de responder, confira se a soma das questões é o total que o edital declara para o meu cargo.
 - "Zerar matéria elimina" só é "sim" se o edital disser que zerar uma disciplina da prova objetiva elimina o candidato. Se não disser, escreva "não". Nota mínima no total e regra da redação não contam.
 - Se não achar a data da prova ou as inscrições, apague a linha.
-- Responda apenas com o conteúdo do arquivo, sem explicações e sem marcação de código.
+- Na resposta com o arquivo (depois de saber o cargo), escreva apenas o conteúdo dele, sem explicações e sem marcação de código.
 
 Formato:
 
@@ -30,7 +32,8 @@ MATÉRIA: <nome> | <número> questões | <pontos por questão> pontos
 - <assunto>
 - <assunto>
 
-(repita o bloco MATÉRIA para cada matéria; para redação, acrescente "| discursiva")`;
+(repita o bloco MATÉRIA para cada matéria; para redação ou prova discursiva, use
+"MATÉRIA: Redação | 1 questão | <nota máxima> pontos | discursiva")`;
 
 async function copy(button) {
   try {
