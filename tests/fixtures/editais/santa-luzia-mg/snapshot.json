@@ -1,0 +1,1132 @@
+{
+  "documentos": [
+    "anexo-1.txt: cargos",
+    "anexo-2.txt: provas",
+    "anexo-3.txt: atribuicoes",
+    "anexo-4.txt: programa",
+    "edital.txt: edital",
+    "retificacao-3.txt: retificacao"
+  ],
+  "prova": "2027-03-14",
+  "inscricoes": "",
+  "cargos": [
+    {
+      "cargo": "1 ANALISTA ADMINISTRATIVO",
+      "materias": [
+        "Conhecimentos Específicos | 33 assuntos 39f698d837 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "2e236eaddb"
+    },
+    {
+      "cargo": "2 ANALISTA DE SISTEMAS",
+      "materias": [
+        "Conhecimentos Específicos | 15 assuntos fc9321dc46 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 10 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "c20b4076c6"
+    },
+    {
+      "cargo": "3 ARQUEÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 21 assuntos 04d09e1a40 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "0f27302f89"
+    },
+    {
+      "cargo": "4 ARQUITETO/ARQUITETO E URBANISTA",
+      "materias": [
+        "Conhecimentos Específicos | 14 assuntos 524218589d | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "2393bd21b7"
+    },
+    {
+      "cargo": "5 ARQUIVISTA",
+      "materias": [
+        "Conhecimentos Específicos | 57 assuntos f1236fce39 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "e0e172003a"
+    },
+    {
+      "cargo": "6 ASSISTENTE ADMINISTRATIVO",
+      "materias": [
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 15 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 1 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 15 pontos 4 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "be7b116706"
+    },
+    {
+      "cargo": "7 ASSISTENTE DA PROCURADORIA",
+      "materias": [
+        "Legislação Específica | 9 assuntos 35dafa345c | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "819f3442a3"
+    },
+    {
+      "cargo": "8 ASSISTENTE SOCIAL",
+      "materias": [
+        "Conhecimentos Específicos | 27 assuntos 81fb6ba147 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "017954191d"
+    },
+    {
+      "cargo": "9 AUDITOR",
+      "materias": [
+        "Conhecimentos Específicos | 115 assuntos 810c247ad9 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4fe65fed56"
+    },
+    {
+      "cargo": "10 AUXILIAR DE SECRETARIA",
+      "materias": [
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 15 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 1 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 15 pontos 4 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4de1e7ef85"
+    },
+    {
+      "cargo": "11 AUXILIAR DE SERVIÇO EDUCACIONAL",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c2710e64ed | questões 10 pontos 5 peso -",
+        "Matemática | 10 assuntos e3de6ffffa | questões 10 pontos 3 peso -",
+        "Conhecimentos Gerais / Atualidades | 5 assuntos 0dac0ec649 | questões 10 pontos 2 peso -",
+        "Legislação Municipal | 3 assuntos e3171c5280 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "7a98a40296"
+    },
+    {
+      "cargo": "12 BIBLIOTECÁRIO",
+      "materias": [
+        "Conhecimentos Específicos | 20 assuntos 105e64412f | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "d4c3caadc3"
+    },
+    {
+      "cargo": "13 BIÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 47 assuntos 9b35e448ed | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a6979d9f7f"
+    },
+    {
+      "cargo": "14 CERIMONIALISTA",
+      "materias": [
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 15 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 1 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 15 pontos 4 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "63e0e3bbd6"
+    },
+    {
+      "cargo": "15 CONTADOR",
+      "materias": [
+        "Conhecimentos Específicos | 18 assuntos d00de7ff8b | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a006c8f983"
+    },
+    {
+      "cargo": "16 CONTROLADOR INTERNO",
+      "materias": [
+        "Conhecimentos Específicos | 114 assuntos 53c262acbc | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "07b56816b9"
+    },
+    {
+      "cargo": "17 COVEIRO",
+      "materias": [
+        "Língua Portuguesa | 13 assuntos c2710e64ed | questões 10 pontos 5 peso -",
+        "Matemática | 10 assuntos e3de6ffffa | questões 10 pontos 3 peso -",
+        "Conhecimentos Gerais / Atualidades | 5 assuntos 0dac0ec649 | questões 10 pontos 2 peso -",
+        "Legislação Municipal | 3 assuntos e3171c5280 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "6b0e15a670"
+    },
+    {
+      "cargo": "18 DENTISTA",
+      "materias": [
+        "Conhecimentos Específicos | 27 assuntos 5a1bee6948 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "1decb1df62"
+    },
+    {
+      "cargo": "19 ECONOMISTA",
+      "materias": [
+        "Conhecimentos Específicos | 45 assuntos 3355fa6c0e | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "182a76adb5"
+    },
+    {
+      "cargo": "20 ENFERMEIRO",
+      "materias": [
+        "Conhecimentos Específicos | 22 assuntos 51fb9cff9c | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "f55eb365db"
+    },
+    {
+      "cargo": "22 ENGENHEIRO AGRIMENSOR",
+      "materias": [
+        "Conhecimentos Específicos | 16 assuntos 52f2d76212 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a8649ec881"
+    },
+    {
+      "cargo": "23 ENGENHEIRO AGRÔNOMO",
+      "materias": [
+        "Conhecimentos Específicos | 11 assuntos 7bed237d78 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "5baf5e96f6"
+    },
+    {
+      "cargo": "24 ENGENHEIRO AMBIENTAL",
+      "materias": [
+        "Conhecimentos Específicos | 44 assuntos 1b988af106 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "76815f60c7"
+    },
+    {
+      "cargo": "21 ENGENHEIRO CIVIL",
+      "materias": [
+        "Conhecimentos Específicos | 43 assuntos f633b021e2 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bec91e24de"
+    },
+    {
+      "cargo": "25 ENGENHEIRO DE SEGURANÇA NO TRABALHO",
+      "materias": [
+        "Conhecimentos Específicos | 27 assuntos 27f88e6b29 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "2d74fc0b59"
+    },
+    {
+      "cargo": "26 ENGENHEIRO DE TRÂNSITO",
+      "materias": [
+        "Conhecimentos Específicos | 16 assuntos 32c1ab1c00 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "36e65594ae"
+    },
+    {
+      "cargo": "27 ENGENHEIRO ELETRICISTA",
+      "materias": [
+        "Conhecimentos Específicos | 63 assuntos 07d47bbf5a | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "ce19212779"
+    },
+    {
+      "cargo": "28 ENGENHEIRO FLORESTAL",
+      "materias": [
+        "Conhecimentos Específicos | 80 assuntos f7096c2c2e | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "995d352a1e"
+    },
+    {
+      "cargo": "29 ENGENHEIRO SANITÁRIO",
+      "materias": [
+        "Conhecimentos Específicos | 22 assuntos 5d6dbf3879 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "b12ad51c87"
+    },
+    {
+      "cargo": "30 FARMACÊUTICO",
+      "materias": [
+        "Conhecimentos Específicos | 14 assuntos 45da33f8e5 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "5e1a6501fc"
+    },
+    {
+      "cargo": "31 FISCAL AMBIENTAL",
+      "materias": [
+        "Conhecimentos Específicos | 52 assuntos 07c4aa7ee0 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [
+        "A retificação nº 3 menciona este cargo: leia o arquivo \"retificacao-3.txt\"."
+      ],
+      "atribuicoes": "d4be44c974"
+    },
+    {
+      "cargo": "32 FISCAL DE POSTURAS",
+      "materias": [
+        "Conhecimentos Específicos | 73 assuntos f2fcecf396 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "112cf32fac"
+    },
+    {
+      "cargo": "33 FISCAL DE TRIBUTOS",
+      "materias": [
+        "Conhecimentos Específicos | 82 assuntos d2ec8d0ad0 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "9e37dd2c95"
+    },
+    {
+      "cargo": "34 FISCAL SANITÁRIO II",
+      "materias": [
+        "Conhecimentos Específicos | 15 assuntos ed032d9762 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "6d8608b417"
+    },
+    {
+      "cargo": "35 FISIOTERAPEUTA",
+      "materias": [
+        "Conhecimentos Específicos | 7 assuntos 5756f4bdab | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "6ddbc8f0b8"
+    },
+    {
+      "cargo": "36 FONOAUDIÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 45 assuntos 3037eb13bc | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a7d18ccd58"
+    },
+    {
+      "cargo": "37 GEÓGRAFO",
+      "materias": [
+        "Conhecimentos Específicos | 12 assuntos fb0e43438a | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4d167d3800"
+    },
+    {
+      "cargo": "38 GEÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 24 assuntos 3af290a7dc | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "46e3532316"
+    },
+    {
+      "cargo": "39 HISTORIADOR",
+      "materias": [
+        "Conhecimentos Específicos | 11 assuntos dcde8c554e | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "d2968dc97b"
+    },
+    {
+      "cargo": "40 JORNALISTA",
+      "materias": [
+        "Conhecimentos Específicos | 15 assuntos ca60ce73fa | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "16bb60e5e9"
+    },
+    {
+      "cargo": "41 MÉDICO DO TRABALHO",
+      "materias": [
+        "Conhecimentos Específicos | 26 assuntos 23bbb8400e | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "5d38862c71"
+    },
+    {
+      "cargo": "42 MÉDICO GENERALISTA",
+      "materias": [
+        "Conhecimentos Específicos | 10 assuntos 6c7f2054cd | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "3ab4ec0374"
+    },
+    {
+      "cargo": "43 MÉDICO VETERINÁRIO",
+      "materias": [
+        "Conhecimentos Específicos | 14 assuntos c86a55068e | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "4e16391529"
+    },
+    {
+      "cargo": "44 MUSEÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 20 assuntos e1fa02aa8e | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "7a1421aa6e"
+    },
+    {
+      "cargo": "45 NUTRICIONISTA",
+      "materias": [
+        "Conhecimentos Específicos | 51 assuntos e533d0862f | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "3753f7b949"
+    },
+    {
+      "cargo": "46 OFICIAL FAZENDÁRIO",
+      "materias": [
+        "Conhecimentos Específicos | 21 assuntos 57f5e0018f | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "dab1ef9198"
+    },
+    {
+      "cargo": "47 PREGOEIRO",
+      "materias": [
+        "Legislação Específica | 37 assuntos 39eb641a19 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "04a544a5c9"
+    },
+    {
+      "cargo": "72 PROCURADOR MUNICIPAL",
+      "materias": [
+        "Conhecimentos Específicos | 558 assuntos 75951071d3 | questões 30 pontos 4 peso -",
+        "Legislação Municipal | 7 assuntos 5ebee2f71c | questões 10 pontos 2 peso -",
+        "Parecer Jurídico | 3 assuntos aca161214a | questões 1 pontos 30 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "7c2e2e56d0"
+    },
+    {
+      "cargo": "48 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB II",
+      "materias": [
+        "Conhecimentos Específicos | 13 assuntos 08596f7352 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "855bda2d13"
+    },
+    {
+      "cargo": "49 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - ARTE",
+      "materias": [
+        "Conhecimentos Específicos | 13 assuntos 08596f7352 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "50 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - CIÊNCIAS",
+      "materias": [
+        "Conhecimentos Específicos | 118 assuntos f2b2a9adf4 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "51 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - EDUCAÇÃO FÍSICA",
+      "materias": [
+        "Conhecimentos Específicos | 34 assuntos 2eec46c821 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "52 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - ENSINO RELIGIOSO",
+      "materias": [
+        "Conhecimentos Específicos | 13 assuntos 08596f7352 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "53 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - GEOGRAFIA",
+      "materias": [
+        "Conhecimentos Específicos | 45 assuntos be6fab1647 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "54 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - HISTÓRIA",
+      "materias": [
+        "Conhecimentos Específicos | 67 assuntos 20a9e7bc77 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "55 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - INGLÊS",
+      "materias": [
+        "Conhecimentos Específicos | 13 assuntos 08596f7352 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "56 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - LÍNGUA PORTUGUESA",
+      "materias": [
+        "Conhecimentos Específicos | 13 assuntos 08596f7352 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "57 PROFESSOR DE EDUCAÇÃO BÁSICA - PEB III - MATEMÁTICA",
+      "materias": [
+        "Conhecimentos Específicos | 128 assuntos 215e7820df | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbf5beaa11"
+    },
+    {
+      "cargo": "58 PSICÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 30 assuntos c617f80d16 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "28fd4237b0"
+    },
+    {
+      "cargo": "59 SUPERVISOR PEDAGÓGICO",
+      "materias": [
+        "Conhecimentos Específicos | 13 assuntos 08596f7352 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "41afe17b72"
+    },
+    {
+      "cargo": "60 TÉCNICO AGRÍCOLA",
+      "materias": [
+        "Conhecimentos Específicos | 35 assuntos 8d57067388 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "6a34e40323"
+    },
+    {
+      "cargo": "61 TÉCNICO AMBIENTAL",
+      "materias": [
+        "Conhecimentos Específicos | 45 assuntos 9911af15f9 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "38e4ca6b34"
+    },
+    {
+      "cargo": "63 TÉCNICO EM EDIFICAÇÕES",
+      "materias": [
+        "Conhecimentos Específicos | 45 assuntos ca32a440a8 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a58538b432"
+    },
+    {
+      "cargo": "64 TÉCNICO EM ENFERMAGEM",
+      "materias": [
+        "Conhecimentos Específicos | 24 assuntos e5e0ff6554 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "bbc8d94de6"
+    },
+    {
+      "cargo": "65 TÉCNICO EM GEOPROCESSAMENTO",
+      "materias": [
+        "Conhecimentos Específicos | 30 assuntos 7211e7b40b | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "aabcb8ac11"
+    },
+    {
+      "cargo": "66 TÉCNICO EM INFORMÁTICA",
+      "materias": [
+        "Conhecimentos Específicos | 35 assuntos 90d0b59cb3 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 27 assuntos 835ea642a0 | questões 5 pontos 2 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 10 pontos 4 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "c32b58791c"
+    },
+    {
+      "cargo": "67 TÉCNICO EM PAISAGISMO",
+      "materias": [
+        "Conhecimentos Específicos | 19 assuntos 24bb743c03 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "5190c8f39b"
+    },
+    {
+      "cargo": "62 TÉCNICO EM SAÚDE BUCAL",
+      "materias": [
+        "Conhecimentos Específicos | 32 assuntos 8100b5a3b1 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "857d618cc4"
+    },
+    {
+      "cargo": "68 TERAPEUTA OCUPACIONAL",
+      "materias": [
+        "Conhecimentos Específicos | 20 assuntos 0e4b8ce45d | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "53f50dcc13"
+    },
+    {
+      "cargo": "69 TESOUREIRO",
+      "materias": [
+        "Conhecimentos Específicos | 29 assuntos f1da998de8 | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "a7bae72753"
+    },
+    {
+      "cargo": "70 TOPÓGRAFO",
+      "materias": [
+        "Conhecimentos Específicos | 36 assuntos 82f1553c79 | questões 20 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 5 pontos 3 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 1 peso -",
+        "Legislação Municipal | 5 assuntos 0bdbe95c10 | questões 10 pontos 2 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "c128fc4296"
+    },
+    {
+      "cargo": "71 TURISMÓLOGO",
+      "materias": [
+        "Conhecimentos Específicos | 23 assuntos b9b09915ad | questões 15 pontos 4 peso -",
+        "Língua Portuguesa | 22 assuntos 27d0f3d43f | questões 10 pontos 3 peso -",
+        "Raciocínio Lógico | 10 assuntos 9d3d2dee79 | questões 5 pontos 2 peso -",
+        "Legislação Geral | 6 assuntos 27628bbe2e | questões 5 pontos 2 peso -",
+        "Noções de Informática | 6 assuntos 4e6596c5a4 | questões 5 pontos 2 peso -",
+        "Redação | 3 assuntos aca161214a | questões 1 pontos 20 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "6b20da00b1"
+    }
+  ]
+}

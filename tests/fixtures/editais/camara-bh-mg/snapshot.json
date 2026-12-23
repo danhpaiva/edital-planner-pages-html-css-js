@@ -1,0 +1,235 @@
+{
+  "documentos": [
+    "edital.txt: edital",
+    "edital.txt: programa",
+    "edital.txt: atribuicoes",
+    "edital.txt: outro",
+    "edital.txt: outro"
+  ],
+  "prova": "2024-04-28",
+  "inscricoes": "19/02/2024 a 19/03/2024",
+  "cargos": [
+    {
+      "cargo": "3 Administrador",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 84 assuntos 28ca6ca634 | questões 35 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "b9bdad8042"
+    },
+    {
+      "cargo": "2 Analista de Controle Interno",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 79 assuntos ce657f9392 | questões 20 pontos 1 peso -",
+        "Conhecimentos de Contabilidade Pública | 31 assuntos 9b1f5e6e76 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Administração | 18 assuntos 83d615c0ff | questões 10 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "5e1486e11d"
+    },
+    {
+      "cargo": "9 Analista de Tecnologia da Informação – área de Desenvolvimento de Sistema",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Conhecimentos Específicos | 46 assuntos 17e67d415d | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "0ef471a3fa"
+    },
+    {
+      "cargo": "10 Analista de Tecnologia da Informação – área de Infraestrutura de Sistema",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Conhecimentos Específicos | 88 assuntos 71e5485a20 | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "0ef471a3fa"
+    },
+    {
+      "cargo": "4 Arquiteto",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 62 assuntos de9d356d04 | questões 35 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "07a31ae996"
+    },
+    {
+      "cargo": "7 Assistente Social",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 10 pontos 1 peso -",
+        "Raciocínio Lógico | 8 assuntos 600557cb38 | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 20 assuntos 95e89cbd6e | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "9412fdeb79"
+    },
+    {
+      "cargo": "11 Consultor Legislativo – área de Administração e Finanças",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Conhecimentos Específicos | 64 assuntos 99561f57cb | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "cbac61fa87"
+    },
+    {
+      "cargo": "6 Consultor Legislativo – área de Saúde Pública",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 93 assuntos 31cf0bece1 | questões 35 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "cbac61fa87"
+    },
+    {
+      "cargo": "5 Contador",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 53 assuntos 8b1894f45f | questões 35 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "5be9f8de73"
+    },
+    {
+      "cargo": "12 Coordenador do Processo Legislativo",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Conhecimentos Específicos | 55 assuntos 83b81d0e43 | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "b98f6c0f87"
+    },
+    {
+      "cargo": "8 Enfermeiro do Trabalho",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 10 pontos 1 peso -",
+        "Raciocínio Lógico | 8 assuntos 600557cb38 | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 24 assuntos 0e3320a083 | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "fd4ba51d9a"
+    },
+    {
+      "cargo": "13 Engenheiro Civil",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Conhecimentos Específicos | 59 assuntos d6146ffd43 | questões 40 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "e043cce07f"
+    },
+    {
+      "cargo": "14 Jornalista",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Raciocínio Lógico | 8 assuntos 600557cb38 | questões 10 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 57 assuntos 220cbbaa0a | questões 20 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "762d5d40f9"
+    },
+    {
+      "cargo": "16 Procurador",
+      "materias": [
+        "Direito Administrativo | 64 assuntos a9149d93cf | questões 15 pontos 1 peso -",
+        "Direito Civil | 29 assuntos 01a7c43682 | questões 10 pontos 1 peso -",
+        "Direito Constitucional | 62 assuntos 27cee608e5 | questões 10 pontos 1 peso -",
+        "Direito do Trabalho | 12 assuntos e8de6edeb9 | questões 5 pontos 1 peso -",
+        "Direito Processual Civil | 74 assuntos 83668eb12a | questões 10 pontos 1 peso -",
+        "Direito Tributário e Financeiro | 73 assuntos dad78cf583 | questões 10 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "ed50eb8dcc"
+    },
+    {
+      "cargo": "15 Publicitário",
+      "materias": [
+        "Língua Portuguesa | 20 assuntos e75ce2a635 | questões 20 pontos 1 peso -",
+        "Raciocínio Lógico | 8 assuntos 600557cb38 | questões 10 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 10 pontos 1 peso -",
+        "Conhecimentos Específicos | 47 assuntos 6fe9cad6cf | questões 20 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "d31a0d9cf5"
+    },
+    {
+      "cargo": "17 Redator",
+      "materias": [
+        "Linguística | 9 assuntos b0d4e80ab4 | questões 15 pontos 1 peso -",
+        "Gramática, Leitura e Interpretação de Texto | 16 assuntos 4e6d2a4b2b | questões 25 pontos 1 peso -",
+        "Técnica Legislativa | 18 assuntos 9f1bab8efe | questões 20 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "670849050e"
+    },
+    {
+      "cargo": "1 Técnico Legislativo II",
+      "materias": [
+        "Língua Portuguesa | 14 assuntos 9a1fb19f2d | questões 20 pontos 1 peso -",
+        "Raciocínio Lógico | 8 assuntos 600557cb38 | questões 15 pontos 1 peso -",
+        "Conhecimentos de Direito Público | 67 assuntos f7dbb2486b | questões 25 pontos 1 peso -"
+      ],
+      "prova": [],
+      "regras": "erro false | total mínimo - | sem zerar false | fração 0.2",
+      "lacunas": [],
+      "avisos": [],
+      "atribuicoes": "0c99a2c6d9"
+    }
+  ]
+}
