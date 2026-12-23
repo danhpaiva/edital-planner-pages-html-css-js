@@ -253,6 +253,15 @@ function templatePlan(cargo, data) {
   const source = data.cargos[cargo.localCode - 1];
   const warnings = [...data.warnings, ...(source.warnings ?? [])];
   for (const s of source.subjects) if (!s.topics.length) warnings.push(`Sem assuntos em "${s.name}".`);
+  const unscored = source.subjects.filter((s) => !(s.questions && s.points));
+  // Só avisa quando o arquivo informa números em outras matérias: aí a falta é um esquecimento.
+  if (unscored.length < source.subjects.length) {
+    for (const s of unscored) {
+      warnings.push(s.essay
+        ? `"${s.name}" está sem a nota máxima e fica fora do simulado.`
+        : `"${s.name}" está sem questões ou pontos: o plano não usa os pesos em nenhuma matéria.`);
+    }
+  }
   return {
     cargo: { name: cargo.name, code: cargo.code, title: cargo.name },
     subjects: source.subjects,

@@ -78,7 +78,7 @@ Quando um edital não é reconhecido, um arquivo não abre ou a leitura fica inc
 
 ### Convertendo com uma IA
 
-O mesmo aviso tem o botão **Copiar instruções para a IA**. Cole o texto num assistente, anexe o edital, diga o cargo e salve a resposta como `.txt`. Ao enviar o `.txt` **junto com o PDF original**, a tela de conferência aponta os assuntos que não aparecem no edital. Ela não detecta o que a IA deixou de fora, e o edital é enviado ao serviço que você escolher.
+O mesmo aviso tem o botão **Copiar instruções para a IA**. Cole o texto num assistente, anexe o edital, diga o cargo (ou escolha na lista que a IA apresentar) e salve a resposta como `.txt`. Ao enviar o `.txt` **junto com o PDF original**, a tela de conferência aponta os assuntos que não aparecem no edital. Ela não detecta o que a IA deixou de fora, e o edital é enviado ao serviço que você escolher.
 
 ## Conferência da leitura
 

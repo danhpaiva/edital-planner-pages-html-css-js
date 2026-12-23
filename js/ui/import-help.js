@@ -5,7 +5,7 @@ import { aiButton } from './ai-prompt.js';
 const MODEL_URL = 'data/modelo-edital.txt';
 
 const STEPS = [
-  'Copie as instruções, cole num assistente de IA, anexe o edital e diga o seu cargo. O edital vai para o serviço que você escolher.',
+  'Copie as instruções, cole num assistente de IA, anexe o edital e diga o seu cargo (se não disser, a IA lista os cargos para você escolher). O edital vai para o serviço que você escolher.',
   'Salve a resposta num arquivo .txt.',
   'Envie o .txt no campo acima sem limpar os arquivos, para o site comparar a resposta com o edital.',
   'Se preferir, baixe o modelo e preencha à mão.',
