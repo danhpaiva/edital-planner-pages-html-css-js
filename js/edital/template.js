@@ -10,7 +10,8 @@ const CARGO = /^CARGO\s*:\s*(.+)$/i;
 const SUBJECT = /^MAT[ÉE]RIA\s*:\s*(.+)$/i;
 const TOPIC = /^[-–*•]\s*(.+)$/;
 
-const content = (text) => linesOf(text).filter((l) => !l.startsWith('#'));
+// Assistentes de IA costumam cercar a resposta com ```: essas linhas não são conteúdo.
+const content = (text) => linesOf(text).filter((l) => !l.startsWith('#') && !l.startsWith('```'));
 
 export const isTemplate = (text) => SIGNATURE.test(content(text)[0] ?? '');
 
