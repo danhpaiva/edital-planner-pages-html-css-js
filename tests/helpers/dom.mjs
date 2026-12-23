@@ -53,6 +53,10 @@ export class Element {
     return this.attributes.get(name) ?? null;
   }
 
+  get parentElement() {
+    return this.parent;
+  }
+
   get children() {
     return this.childNodes.filter((node) => node instanceof Element);
   }

@@ -128,28 +128,77 @@ function flagsOf(subject, plan) {
   return flags;
 }
 
+/* ---------- Arquivo .txt contra o edital original ---------- */
+
+/**
+ * O assunto está no edital? Aceita pequenas diferenças de redação: basta a maioria dos
+ * trios de palavras seguidas aparecer no original.
+ */
+function isQuoted(topic, original) {
+  const whole = squash(topic);
+  if (whole.length < 4 || original.includes(whole)) return true;
+  const words = topic.split(/\s+/).map(squash).filter(Boolean);
+  if (words.length < 4) return false;
+  const trios = words.slice(2).map((_, i) => words[i] + words[i + 1] + words[i + 2]);
+  return trios.filter((t) => original.includes(t)).length / trios.length >= 0.6;
+}
+
+function compareSubject(subject, index) {
+  const missing = subject.topics.filter((t) => !isQuoted(t, index.text));
+  const flags = subject.topics.length ? [] : ['Nenhum assunto foi lido.'];
+  if (missing.length) {
+    const examples = missing.slice(0, 3).map((t) => `"${t.slice(0, 80)}"`).join(', ');
+    flags.push(`${missing.length} de ${subject.topics.length} assunto(s) não aparecem no edital: ${examples}.`);
+  }
+  return { flags, excerpt: locate(index, subject.topics)?.excerpt ?? '' };
+}
+
+/** `lines` é o texto do edital que o site não soube ler, mas que serve de prova do que o .txt afirma. */
+function reviewAgainstOriginal(plan, lines) {
+  if (!lines.length) {
+    return {
+      total: { status: 'none', read: 0, declared: [] },
+      note: 'Para comparar este arquivo com o edital, envie o PDF original junto, sem limpar os arquivos.',
+      subjects: plan.subjects.map((s) => ({ name: s.name, topics: s.topics, questions: s.questions, flags: [], excerpt: '' })),
+    };
+  }
+  const index = indexLines(lines);
+  const [year, month, day] = plan.examDate.split('-');
+  const dateFound = !plan.examDate || index.text.includes(squash(`${day}/${month}/${year}`));
+  return {
+    total: checkTotal(plan, lines),
+    note: `Comparei o .txt com o edital enviado.${dateFound ? '' : ` A data da prova ${day}/${month}/${year} não aparece nele.`}`
+      + ' A comparação aponta o que foi acrescentado, não o que ficou de fora: confira pelo trecho.',
+    subjects: plan.subjects.map((s) => ({
+      name: s.name, topics: s.topics, questions: s.questions,
+      // A redação costuma vir descrita com outras palavras.
+      ...(s.essay ? { flags: [], excerpt: '' } : compareSubject(s, index)),
+    })),
+  };
+}
+
 /* ---------- API ---------- */
 
 /** Relatório de conferência do plano de um cargo. */
 export function reviewPlan(analysis, code, plan) {
   const { contest } = analysis.cargos.find((c) => c.code === code);
-  // Um arquivo no modelo .txt foi escrito pelo próprio usuário: não há original a comparar.
-  const lines = contest.template ? [] : contest.docs.filter((d) => !d.outdated).flatMap((d) => d.lines);
-  const index = contest.template ? null : indexLines(contest.programLines);
+  // Um arquivo .txt é comparado com os demais documentos enviados, se houver.
+  if (contest.template) {
+    return reviewAgainstOriginal(plan, analysis.docs.filter((d) => d.type !== 'modelo' && !d.outdated).flatMap((d) => d.lines));
+  }
+  const lines = contest.docs.filter((d) => !d.outdated).flatMap((d) => d.lines);
+  const index = indexLines(contest.programLines);
   const essays = new Set(plan.subjects.filter((s) => s.essay).map((s) => s.name));
 
   const subjects = plan.subjects.map((subject) => {
     // Os assuntos da redação são sugeridos pelo site, não vêm do edital.
-    const source = index && !essays.has(subject.name) ? locate(index, subject.topics) : null;
+    const source = essays.has(subject.name) ? null : locate(index, subject.topics);
     const flags = essays.has(subject.name) ? [] : flagsOf(subject, plan);
-    if (index && !essays.has(subject.name) && subject.topics.length && (!source || source.share < 0.6)) {
+    if (!essays.has(subject.name) && subject.topics.length && (!source || source.share < 0.6)) {
       flags.push('Não localizei a maior parte dos assuntos num mesmo trecho do edital.');
     }
     return { name: subject.name, topics: subject.topics, questions: subject.questions, flags, excerpt: source?.excerpt ?? '' };
   });
 
-  return {
-    total: contest.template ? { status: 'none', read: 0, declared: [] } : checkTotal(plan, lines),
-    subjects,
-  };
+  return { total: checkTotal(plan, lines), note: '', subjects };
 }

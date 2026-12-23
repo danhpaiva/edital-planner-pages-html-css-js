@@ -1,0 +1,55 @@
+// Pedido pronto para um assistente de IA converter o edital no modelo .txt do site.
+import { el, notify } from './dom.js';
+
+export const AI_PROMPT = `Converta o edital de concurso em anexo para o formato de texto abaixo.
+
+Antes de começar, pergunte qual é o meu cargo, se eu ainda não disse.
+
+Regras:
+- Use somente o que está escrito no edital. Não invente, não complete e não resuma.
+- Copie cada assunto com as mesmas palavras do edital, um por linha, começando com "- ".
+- Inclua todas as matérias da prova do meu cargo, inclusive as comuns a todos os cargos.
+- Se o edital não informar questões ou pontos, deixe de fora. Não estime.
+- Se não achar a data da prova ou as inscrições, apague a linha.
+- Responda apenas com o conteúdo do arquivo, sem explicações e sem marcação de código.
+
+Formato:
+
+EDITAL PLANNER
+Concurso: <órgão e número do edital>
+Data da prova: <dd/mm/aaaa>
+Inscrições: <dd/mm/aaaa a dd/mm/aaaa>
+Zerar matéria elimina: <sim ou não>
+
+CARGO: <nome do cargo>
+
+MATÉRIA: <nome> | <número> questões | <pontos por questão> pontos
+- <assunto>
+- <assunto>
+
+(repita o bloco MATÉRIA para cada matéria; para redação, acrescente "| discursiva")`;
+
+async function copy(button) {
+  try {
+    await navigator.clipboard.writeText(AI_PROMPT);
+    notify('Instruções copiadas. Cole no assistente de IA e anexe o edital.', 'success');
+  } catch (error) {
+    console.warn(error);
+    // Sem acesso à área de transferência, o texto fica à mão para copiar.
+    const parent = button.parentElement;
+    let box = parent.querySelector('textarea'); // um clique repetido não cria outra caixa
+    if (!box) {
+      box = el('textarea', { className: 'help__prompt', readOnly: true, rows: 8, value: AI_PROMPT });
+      parent.append(box);
+    }
+    box.focus();
+    box.select?.();
+    notify('Não consegui copiar sozinho: selecione o texto abaixo e copie.', 'error');
+  }
+}
+
+export function aiButton() {
+  const button = el('button', { type: 'button', className: 'btn btn--primary', textContent: 'Copiar instruções para a IA' });
+  button.addEventListener('click', () => copy(button));
+  return button;
+}

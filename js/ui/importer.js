@@ -58,6 +58,9 @@ function renderImport() {
       if (doc.outdated) note = 'ignorado: há versão mais nova';
       // Sem nenhum cargo reconhecido, nada foi de fato aproveitado.
       if (!doc.outdated && (doc.type === 'desconhecido' || !analysis.cargos.length)) note = 'não usado';
+      // Com um .txt, o edital que o site não soube ler vira a base da comparação.
+      const onlyTemplate = analysis.cargos.length && analysis.cargos.every((c) => c.contest.template);
+      if (onlyTemplate && doc.type !== 'modelo' && !doc.outdated) note = 'usado para conferir o .txt';
       return el('li', {}, el('strong', { textContent: label }), el('span', { textContent: `${doc.file}, ${note}` }));
     })
   );

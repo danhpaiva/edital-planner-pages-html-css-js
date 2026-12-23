@@ -45,6 +45,7 @@ export function openReview(report, cargo) {
     ? `${flagged} de ${report.subjects.length} matérias merecem atenção. Compare com o trecho do edital.`
     : 'Nenhum alerta automático. Ainda assim, compare uma ou duas matérias com o edital.';
   $('#review-total').replaceChildren(...[
+    report.note && el('p', { textContent: report.note }),
     el('p', { className: total.tone === 'ok' ? 'review__ok' : 'warning', textContent: total.text }),
     total.evidence.length && el('details', {},
       el('summary', { textContent: 'Ver a linha do edital' }),

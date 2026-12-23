@@ -1,12 +1,14 @@
 // Aviso para quando um edital não é lido por inteiro: diz o que houve e oferece o modelo .txt.
 import { el } from './dom.js';
+import { aiButton } from './ai-prompt.js';
 
 const MODEL_URL = 'data/modelo-edital.txt';
 
 const STEPS = [
-  'Baixe o modelo e abra num editor de texto.',
-  'Copie do edital o cargo, as matérias e os assuntos (questões e pontos, se houver).',
-  'Salve como .txt e envie no mesmo campo acima.',
+  'Copie as instruções, cole num assistente de IA, anexe o edital e diga o seu cargo. O edital vai para o serviço que você escolher.',
+  'Salve a resposta num arquivo .txt.',
+  'Envie o .txt no campo acima sem limpar os arquivos, para o site comparar a resposta com o edital.',
+  'Se preferir, baixe o modelo e preencha à mão.',
 ];
 
 /**
@@ -14,7 +16,7 @@ const STEPS = [
  * @returns {HTMLElement}
  */
 export function helpCard({ title, details = [], steps = STEPS }) {
-  const link = el('a', { className: 'btn btn--primary', textContent: 'Baixar o modelo .txt' });
+  const link = el('a', { className: 'btn', textContent: 'Baixar o modelo .txt' });
   link.setAttribute('href', MODEL_URL);
   link.setAttribute('download', 'modelo-edital.txt');
   return el('div', { className: 'help' },
@@ -22,7 +24,7 @@ export function helpCard({ title, details = [], steps = STEPS }) {
     details.length && el('ul', {}, ...details.map((text) => el('li', { textContent: text }))),
     el('p', { textContent: 'Como resolver:' }),
     el('ol', {}, ...steps.map((text) => el('li', { textContent: text }))),
-    link);
+    el('div', { className: 'buttons' }, aiButton(), link));
 }
 
 const looksLikeModel = (text) => /^\s*(MAT[ÉE]RIA|CARGO)\s*:/im.test(text) && !/^\s*EDITAL PLANNER\b/im.test(text);

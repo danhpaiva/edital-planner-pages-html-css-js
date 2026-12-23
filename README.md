@@ -76,6 +76,10 @@ A primeira linha identifica o formato. O que o leitor não entender aparece como
 
 Quando um edital não é reconhecido, um arquivo não abre ou a leitura fica incompleta, o site explica o que houve e oferece o modelo para baixar.
 
+### Convertendo com uma IA
+
+O mesmo aviso tem o botão **Copiar instruções para a IA**. Cole o texto num assistente, anexe o edital, diga o cargo e salve a resposta como `.txt`. Ao enviar o `.txt` **junto com o PDF original**, a tela de conferência aponta os assuntos que não aparecem no edital. Ela não detecta o que a IA deixou de fora, e o edital é enviado ao serviço que você escolher.
+
 ## Conferência da leitura
 
 Antes de montar o plano, uma tela compara a soma das questões com o total declarado no edital, destaca matérias suspeitas (poucos assuntos, parêntese sem par, título de outra parte no meio) e mostra o trecho de onde cada matéria foi lida.
@@ -208,7 +212,7 @@ HTML5, CSS3 e JavaScript (ES Modules), sem frameworks. A única dependência ext
 │   ├── exporter.js          .ics, .csv, .json e impressão
 │   ├── markdown.js          exportação e importação em .md
 │   ├── storage.js           localStorage e validação dos dados
-│   └── ui/                  um módulo por área da tela
+│   └── ui/                  um módulo por área da tela (inclui o pedido para a IA)
 ├── data/
 │   ├── dicas.json
 │   ├── modelo-edital.txt    formato padrão para preencher
